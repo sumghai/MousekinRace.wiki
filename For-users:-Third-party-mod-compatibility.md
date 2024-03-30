@@ -8,7 +8,17 @@ The Mousekin Race mod comes with built-in compatibility for various official DLC
 |Biotech|• Mousekins have a custom Mousekin xenotype, with a mouse voice gene<br>• Mousekins can only breed with other Mousekins<br>• Mousekin babies can eat Barley Porridge as baby food<br>• Mousekin children can wear base game children's apparel<br>• Mousekins cannot wear bandolier, mechlord suit and sash apparel (known issue, will be fixed in future updates)|
 
 # Compatible mods
-coming soon
-<!--|Mod|Details|
+|Mod|Details|
 |---|---|
-|[**Alpha Genes**](https://steamcommunity.com/workshop/filedetails/?id=2891845502)|• Pawns with Brittle Bones genes will not get injured when using MedPods|-->
+|[**Combat Extended**](https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044)|• Mousekins, animals, apparel and weapons all have built-in patches<br>• Mousekin ranged weapons require craftable Mousekin-specific ammunition<br>• Mousekins can wear some CE headgear, carry shields and backpacks|
+|[**Flowers (Continued)**](https://steamcommunity.com/sharedfiles/filedetails/?id=2025555200)|• Mousekin beehive will recognize flowers from this mod for honey and beeswax production|
+|[**Medieval Overhaul**](https://steamcommunity.com/sharedfiles/filedetails/?id=2553700067)|• Mousekin Cloverbury cheese is recategorized under MO's cheeses thing category<br>• MO cheeses count towards Mousekin's "ate cheese" mood debuffs|
+|**NewRatkinPlus**|• Ratkin and Mousekin factions have lower than normal mutual starting goodwill, due to a "Mousekin vs. Non-Mousekin rodentkind" modifier<br>&nbsp;&nbsp;&nbsp;&nbsp;• Ratkin factions have very negative mutual starting goodwill towards the Mousekin Kingdom NPC faction, for lore reasons<br>• Mousekins have unique butcher and eating thoughts for Ratkin corpses and meat<br>• Mousekins cannot build Ratkin buildings<br>• Ratkins get mood debuff from seeing Mousekin Pudgemice pets|
+|[**Otter Pirates**](https://github.com/ottersholdhands/Otter-Pirates)|• Otter and Mousekin factions have higher than normal mutual starting goodwill|
+|[**OverflowingFlowers**](https://steamcommunity.com/workshop/filedetails/?id=3005103112)|• Mousekin beehive will recognize flowers from this mod for honey and beeswax production|
+|[**Spidercamp's Decorative Plants (Continued)**](https://steamcommunity.com/sharedfiles/filedetails/?id=2453107898)|• Mousekin beehive will recognize flowers from this mod for honey and beeswax production|
+|[**Vanilla Brewing Expanded**](https://steamcommunity.com/sharedfiles/filedetails/?id=2186560858)|• VBE alcohol mushes and ciders can be prepared at Mousekin Brewery workbenches|
+|[**Vanilla Cooking Expanded**](https://steamcommunity.com/workshop/filedetails/?id=2134308519)|• Mousekin Cloverbury cheese is recategorized under VCE's cheeses thing category<br>• VCE cheeses count towards Mousekin's "ate cheese" mood debuffs<br>• Mousekin wheat and flour are replaced with VCE wheat and flour<br>• Mousekin Windmills have their flour milling item processor feature disabled<br>• Mousekin recipes that originally use Mousekin flour now use VCE flour<br>• Mousekin recipes that originally use Mousekin Cloverbury cheese can now also use any VCE cheese|
+|[**Vanilla Plants Expanded**](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308522)|• Mousekin Ploughman's lunch recipe now requires VPE onions|
+|[**VGP Garden Gourmet**](https://steamcommunity.com/sharedfiles/filedetails/?id=2007062982)|• Mousekin Cloverbury cheese is recategorized under VGP's cooking supplies thing category<br>• VGP cheeses count towards Mousekin's "ate cheese" mood debuffs|
+|[**VGP Xtra Trees and Flowers**](https://steamcommunity.com/sharedfiles/filedetails/?id=2007064094)|• Mousekin beehive will recognize flowers from this mod for honey and beeswax production|
