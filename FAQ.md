@@ -19,6 +19,11 @@ For all other scenarios, you can customize your starting ideology as usual.
 
 ***
 
+#### Q: Why aren't the Mousekin Brigands spawning bases in the world?
+A: This is by design - the brigands are roving bandits who don't have faction bases, and so technically cannot be defeated. Instead, they'll continue to periodically harass settlements.
+
+***
+
 #### Q: Why don't Mousekins like cheese? Don't all mice eat cheese?
 A: In real life, mice prefer nuts, fruits and cereals over cheese, according to [a 2006 study at Manchester Metropolitan University](http://news.bbc.co.uk/2/hi/uk_news/england/manchester/5319210.stm).
 
