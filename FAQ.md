@@ -6,14 +6,14 @@ The NPC factions, backstories and race mechanics provide the necessary cultural 
 ***
 
 #### Q: Why can't I remove the Mousekin Kingdom and Independent Mousekin factions at the Create World screen?
-A: If you are running the official Mousekin Settlers or Mousekin Refugee scenarios included in the mod, both of these NPC factions are required for the (future) faction allegiance system. From a lore perspective, your Mousekin colonists originated from the the Mousekin Kingdom, and may still have relatives and other ties back there.
+A: If you are running the official Mousekin Settlers or Mousekin Refugee scenarios included in the mod, both of these NPC factions are required for the Faction Allegiance system. From a lore perspective, your Mousekin colonists originated from the the Mousekin Kingdom, and may still have relatives and other ties back there.
 
 For all other scenarios, you can optionally remove any Mousekin NPC faction to suit your desired scenario.
 
 ***
 
 #### Q: Why can't I change the starting ideology of my Mousekin colony when the Ideology DLC is active?
-A: If you are running the official Mousekin Settlers or Mousekin Refugee scenarios included in the mod, your colonists' default starting ideology is preset to Word of Valerian, because from a lore perspective, your Mousekin colonists originated from the the Mousekin Kingdom. The (future) faction allegiance system will allow you to adopt new Mousekin ideologies depending on which host faction you choose.
+A: If you are running the official Mousekin Settlers or Mousekin Refugee scenarios included in the mod, your colonists' default starting ideology is preset to Word of Valerian, because from a lore perspective, your Mousekin colonists originated from the the Mousekin Kingdom. You can later adopt new Mousekin ideologies, depending on which host faction you choose through the Faction Allegiance system.
 
 For all other scenarios, you can customize your starting ideology as usual.
 
