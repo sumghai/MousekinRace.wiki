@@ -10,6 +10,7 @@ The Mousekin Race mod comes with built-in compatibility for various official DLC
 # Compatible mods
 |Mod|Details|
 |---|---|
+|[**[CAT] Show Hair With Hats or Hide All Hats**](https://steamcommunity.com/sharedfiles/filedetails/?id=2879080074)|• Compatible (SHWH patched to work correctly with Mousekin hooded apparel)|
 |[**Combat Extended**](https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044)|• Mousekins, animals, apparel and weapons all have built-in patches<br>• Mousekin ranged weapons require craftable Mousekin-specific ammunition<br>• Mousekins can wear some CE headgear, carry shields and backpacks<br>• Firecracker Rocket ammo is only craftable if the player has pledged allegiance to the Indy Town faction via the Faction Allegiance system|
 |[**Flowers (Continued)**](https://steamcommunity.com/sharedfiles/filedetails/?id=2025555200)|• Mousekin beehive will recognize flowers from this mod for honey and beeswax production|
 |[**Medieval Overhaul**](https://steamcommunity.com/sharedfiles/filedetails/?id=2553700067)|• Mousekin Cloverbury cheese is recategorized under MO's cheeses thing category<br>• MO cheeses count towards Mousekin's "ate cheese" mood debuffs<br>• Mousekin wheat plant, crop and flour replaced with MO's own wheat and flour<br>• Windmills will process MO wheat into flour instead of their original Mousekin equivalents|
@@ -23,3 +24,8 @@ The Mousekin Race mod comes with built-in compatibility for various official DLC
 |[**Vanilla Plants Expanded**](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308522)|• Mousekin Ploughman's lunch recipe now requires VPE onions|
 |[**VGP Garden Gourmet**](https://steamcommunity.com/sharedfiles/filedetails/?id=2007062982)|• Mousekin Cloverbury cheese is recategorized under VGP's cooking supplies thing category<br>• VGP cheeses count towards Mousekin's "ate cheese" mood debuffs|
 |[**VGP Xtra Trees and Flowers**](https://steamcommunity.com/sharedfiles/filedetails/?id=2007064094)|• Mousekin beehive will recognize flowers from this mod for honey and beeswax production|
+
+# Incompatible mods
+|Mod|Details|
+|---|---|
+|[**Hats Display Selection**](https://steamcommunity.com/workshop/filedetails/?id=1542291825)|• Turns Mousekins wearing hooded apparel, and subsequently breaks pawn rendering<br>• Mod author Velc notified, but unresponsive to bug fix request<br>• **Recommend players use [[CAT] Show Hair With Hats or Hide All Hats](https://steamcommunity.com/sharedfiles/filedetails/?id=2879080074) instead**|
