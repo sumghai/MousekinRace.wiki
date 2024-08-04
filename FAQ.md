@@ -24,6 +24,11 @@ A: This is by design - the brigands are roving bandits who don't have faction ba
 
 ***
 
+#### Q: Why aren't the Rodemani nomads spawning bases in the world?
+A: Again, this is by design - by definition, nomads don't have fixed camps or bases.
+
+***
+
 #### Q: Why don't Mousekins like cheese? Don't all mice eat cheese?
 A: In real life, mice prefer nuts, fruits and cereals over cheese, according to [a 2006 study at Manchester Metropolitan University](http://news.bbc.co.uk/2/hi/uk_news/england/manchester/5319210.stm).
 
