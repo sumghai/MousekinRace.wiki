@@ -27,6 +27,4 @@ The Mousekin Race mod comes with built-in compatibility for various official DLC
 |[**VGP Xtra Trees and Flowers**](https://steamcommunity.com/sharedfiles/filedetails/?id=2007064094)|• Mousekin beehive will recognize flowers from this mod for honey and beeswax production|
 
 # Incompatible mods
-|Mod|Details|
-|---|---|
-|[**Hats Display Selection**](https://steamcommunity.com/workshop/filedetails/?id=1542291825)|• Turns Mousekins wearing hooded apparel, and subsequently breaks pawn rendering<br>• Mod author Velc notified, but unresponsive to bug fix request<br>• **Recommend players use [[CAT] Show Hair With Hats or Hide All Hats](https://steamcommunity.com/sharedfiles/filedetails/?id=2879080074) instead**|
+* None known
