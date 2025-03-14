@@ -33,6 +33,15 @@ For all other scenarios, you can customize your starting ideology as usual.
 
 ***
 
+#### Q: Why does this mod disable various early workbenches and production buildings from the base game?
+A: If you are running the official Mousekin Settlers or Mousekin Refugee scenarios included in the mod, the mice originated from the Mousekin Kingdom, and are initially limited by their medieval tech level / style. This also cuts down on Architect Menu clutter.
+
+Should you choose to progress your mice to industrial/spacer tech, you will gain access to electric versions of the regular base game workbenches and production buildings.
+
+Players who choose to run mixed-species colonies will retain access to both Mousekin and base game pre-industrial workbenches.
+
+***
+
 #### Q: Why aren't the Mousekin Brigands spawning bases in the world?
 A: This is by design - the brigands are roving bandits who don't have faction bases, and so technically cannot be defeated. Instead, they'll continue to periodically harass settlements.
 
