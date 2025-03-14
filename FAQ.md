@@ -1,7 +1,21 @@
 #### Q: Is there a lite (race-only) version of this mod?
-A: No, and I have no plans to make a lite version.
+A: No, and I have no plans to make a lite version. 
 
 The NPC factions, backstories and race mechanics provide the necessary cultural context for the intended gameplay experience.
+
+***
+
+#### Q: Could you make this just a Biotech DLC xenotype, instead of a HAR race mod?
+A: To maximize availability to all players, I do not make make mods that are entirely locked behind paid DLCs, and so I will not be porting the race mod as an exclusively Biotech xenotype.
+
+The HAR framework also offers far more features that the Biotech DLC xenotype/gene system, and more importantly, treats race mods as true alien races with non-human anatomy rather than simply variations/offshoots of baseline humans. Any unsubstantiated rumors regarding the framework's performance or stability should be disregarded.
+
+This race mod does, however, implement basic xenotype support to ensure that the mice are different from baseliner humans and prevents them from cross-breeding with other xenotypes to form hybrids, as well as limited gene inheritance (head hair color).
+
+***
+
+#### Q: Could you make add more fur colors/pattern to the mice?
+A: I have no plans to do so, as non-white fur colors and patterns will visually conflict with the colored head hair of the mice, as well as narratively contradict the race description, name generators, lore etc.
 
 ***
 
