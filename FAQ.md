@@ -73,3 +73,8 @@ A: Unless you're from a cultural background where all rodents are collectively r
 A: Mousekins are anthropomorphic furry white mice, who naturally evolved into sentience over thousands of years on various RimWorlds, and are limited to a late-medieval to pre-industrial level of technology. They are primarily inspired by third-party works such as Brian Jacques' [_Redwall_](https://en.wikipedia.org/wiki/Redwall) novels, David Petersen's [_Mouse Guard_](https://en.wikipedia.org/wiki/Mouse_Guard) comics, Jill Barklem's [_Brambly Hedge_](https://en.wikipedia.org/wiki/Brambly_Hedge) children's picture books, and Epoch's [Sylvanian Families](https://en.wikipedia.org/wiki/Sylvanian_Families) toys.
 
 [Popular Asian Ratgirl Race] are a genetically-modified human subspecies often described as demi-humans, ['kemonomimi' (獣耳, “beast ears”) or 'dongmulgwi' (동물귀, “animal ears”)](https://en.wikipedia.org/wiki/Moe_anthropomorphism#Animals). They are mainly inspired by [Nazrin](https://touhou.fandom.com/wiki/Nazrin) from the [Touhou Project series](https://en.wikipedia.org/wiki/Touhou_Project) of bullet hell games, and their technology level and theme varies wildly between medieval, fantasy, and sci-fi, as well as K-pop, J-pop and C-pop idol culture.
+
+***
+
+#### Q: Will we see the Grimalkin Race someday?
+A: Yes, they're planned for a future update - the Grimalkins will be a non-playable race and faction of North Korea black cats, with Cold War-era industrial technology, and will mainly serve as an antagonist faction to the mice.
