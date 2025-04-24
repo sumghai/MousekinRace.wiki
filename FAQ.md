@@ -52,13 +52,6 @@ A: Again, this is by design - by definition, nomads don't have fixed camps or ba
 
 ***
 
-#### Q: In Mousekin scenarios, why can't the mice build early the vanilla/normal research bench, workbenches and other production buildings?
-A: The Mousekin scenarios are intended to be played specifically from a Mousekin cultural and technological point-of-view (i.e. medieval and pre-industrial), and to reduce Architect Menu bloat, some of the starting vanilla/normal buildings accessible in the default baseliner human scenarios have been disabled for the mice.
-
-Should you choose to (non-canonically) take your make to the industrial or spacer tech levels, higher-level vanilla/normal research benches and production buildings are automatically unlocked.
-
-***
-
 #### Q: Why don't Mousekins like cheese? Don't all mice eat cheese?
 A: In real life, mice prefer nuts, fruits and cereals over cheese, according to [a 2006 study at Manchester Metropolitan University](http://news.bbc.co.uk/2/hi/uk_news/england/manchester/5319210.stm).
 
