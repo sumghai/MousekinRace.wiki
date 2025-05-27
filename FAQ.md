@@ -52,6 +52,11 @@ A: Again, this is by design - by definition, nomads don't have fixed camps or ba
 
 ***
 
+#### Q: Why do some research projects not unlock anything?
+A: Some research projects are currently empty, and are placeholders for future content.
+
+***
+
 #### Q: Why don't Mousekins like cheese? Don't all mice eat cheese?
 A: In real life, mice prefer nuts, fruits and cereals over cheese, according to [a 2006 study at Manchester Metropolitan University](http://news.bbc.co.uk/2/hi/uk_news/england/manchester/5319210.stm).
 
