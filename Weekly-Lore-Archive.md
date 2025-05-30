@@ -1,0 +1,421 @@
+An archive of all Trivia and Mousekin Lore of the Week entries, originally published in the lore channel on the [Mousekin Race Discord Server](https://discord.gg/7N4bquUWqU).
+
+# Trivia
+### 15 May 2021
+Mousekins show familial or romantic affection for other members of their species by grooming each other's body fur, kneading each other's cheeks and stroking each other's tails.
+
+WARNING: Under no circumstances should any non-Mousekins attempt such acts with a Mousekin.
+***
+### 28 May 2021
+Mousekins traditionally name their Giant Cavies after nuts (e.g. Chestnut, Walnut, Peanut, Hazelnut, Pistachio, Macadamia), and pet Pudgemice with words that end in "bbles" (e.g. Bubbles, Dibbles, Pebbles)
+***
+### 24 Sep 2021
+Mousekins have a tendency to apologize by kneeling and prostrating themselves, much like the Japanese [dogeza](https://en.wikipedia.org/wiki/Dogeza) pose.
+***
+### 10 Feb 2022
+Nearly all Mousekin mothers prefer to give birth to pups at home, even those with convenient access to state-of-the-art healthcare in the United Colonial Federation.
+
+Xenoanthropologists believe this behaviour arose from ancestral proto-Mousekins only committing to mating, birthing and raising pups if they can construct well-insulated nests hidden away from predators.
+***
+### 10 Mar 2022
+Mousekins generally insist on ground burials for their deceased kin, as they believe this allows for the repose of their souls for the journey to The Great Garden.
+
+Most peasants, commoners and middle-class mice are buried in simple flower-filled wooden coffins with graves marked by wooden crosses or simple stone slab markers, while esteemed knights, nobles and royals are interred in sarcophagi or family crypts.
+
+Funeral pyres, and sea/sky/space burials are considered extremely abhorrent, as this condemns the souls to wander The Wasteland forever. Particularly heinous criminals executed by neckbreaking (essentially a giant spring-loaded mousetrap) are usually unceremoniously burned in a pit, while heretics are burned at the stake.
+
+For the few Mousekins that manage to venture out into deep space either by their own accord or as citizens of the United Colonial Federation, this has often posed problems for their non-Mousekin crewmates, as Mousekin bodies need to be preserved for burial, preferably on a terrestrial planet where living relatives can visit and mourn them regularly.
+***
+### 30 Aug 2022
+Like most human parents, Mousekin parents regard a pup's First Words and First (unaided) Steps as milestones.
+
+Mousekin parents additionally celebrate a pup's First Nut - whereby a pup deshells and eats their first nut unaided - which essentially marks an important developmental milestone where a pup/mouseling is able to consume fully solid food (as opposed to breast milk, cow's milk or barley mash)
+***
+### 28 Nov 2022
+While most humans view Mousekin with disdain and Mousekin (in turn) generally distrust "smoothskins", a few lost or injured human travellers have expressed gratitude when speaking of mouse villages offering food, shelter and medical care without expecting rewards.
+
+# Lore of the Week
+### 17 Feb 2024
+Due to Mousekins preferring to settle in temperate regions, tropical fruits are rare and prized delicacies.
+
+Most nobles would only encounter banana, mangos, pineapples and papayas once in their lifetimes, while a Mousekin King would be lucky to enjoy said fruits once a year at most. Commoners, meanwhile, would weave fanciful tales of such fruits possessing mythical healing properties.
+
+Historically, there have been one or two instances where a Mousekin commoner gained hereditary noble titles simply by chancing upon a single banana from a passing smoothskin trader and offering it to their King.
+***
+### 24 Feb 2024
+Ice cream is regarded as a delicacy amongst Mousekin nobility and royalty, and is made by freezing a mixture of milk, cream, egg yolks and a sweetener (honey or sugar) in barrels of snow collected in winter mixed with salt to lower its freezing/melting temperature. 
+
+Lower nobles typically have their ice cream bases sweetened with honey, which are served garnished with berry or other fruit compotes. Meanwhile, upper nobles, knight commanders and royalty almost exclusively prefer sugar-sweetened ice cream flavored with Nyam nuts (equivalent to smoothskin human vanilla ice cream). Chocolate-flavored ice cream is considered decadent by adults, and typically only served to Mouseling princes and princesses.
+
+Commoners, Guardeners and knights are usually forbidden from eating ice cream, although a few sympathetic knight commanders have been known to sneak leftovers to favored subordinates.
+***
+### 2 Mar 2024
+The Mousekin Woodsman's bycocket was originally worn by woodsmen and gamekeepers in service of local Mousekin nobles.
+
+After a number of Mousekin woodsmen came into contact with smoothskin human outlander traders and travellers, they became enamored with the ideals of representative democracy, and coupled with simmering frustrations over mistreatment of their families by the aristocracy and royalty, declared independence from the Mousekin kingdom.
+
+Thereafter, bycockets and (bright) green apparel were banned throughout Mousekin kingdoms, as they were now regarded as symbols of rebellion. Loyalist Mousekin peasants and citizens made do with darker and more subdued shades of green.
+***
+### 9 Mar 2024
+Chonko and Nyam nuts contain trace amounts of methylxanthine alkaloid muroidine, which acts as a stimulant for Mousekins and some other rodentlike races. The pure alkaloid by itself has little to no effect, and requires the presence of fats and proteins found in nuts to be fully absorbed into the body.
+
+Consensus amongst the scientific community in the United Colonial Federation and the greater Pleiades star cluster is that consumption of Chonko and Nyam nuts by non-sapient rodents kickstarted accelerated neural pathway formation, which led to the evolution of sentient Mousekins within a few thousand years. However, the effect mostly plateaus after a certain level of neurological development.
+
+Muroidine has no effect on the neurological systems of humans and rodent-like demi-humans, suggesting significant differences in brain structure with Mousekins.
+***
+### 16 Mar 2024
+Aside from tending the kingdom's flower gardens and law enforcement, Mousekin Guardener chapters also serve as florists and apothecaries in their local communities. The income from such activities supplements the limited stipend provided by the Mousekin King and distributed through the Guardeners' Grand Floral Lodge.
+***
+### 23 Mar 2024
+While most Mousekin feudal societies are gradually transitioning to calling seasons Spring/Summer/Autumn/Winter, archaic terms like Flower Season / Highsun Season / Harvest Season / Snow Season are still used by older Mousekins or more traditional institutions (e.g. Order of Floral Guardians)
+***
+### 30 Mar 2024
+Facial hair on Mousekin males are limited to moustaches, which are carefully trimmed with scissors to avoid accidentally cutting off whiskers or shaving off white body fur.
+
+The deity Valerian the Wise was described in scripture as having a full flowing beard, although scholars still debate as to how that is possible given the current understanding of Mousekin physiology.
+***
+### 6 Apr 2024
+Mousekin country bread loaves are made with flour from a particular cultivar of wheat that produces very soft, fluffy and milky crumb. The closest real-life equivalent in terms of texture and taste is the Japanese shokupan (食パン, milk bread).
+***
+### 13 Apr 2024
+Almost all Mousekin cottages, residences and other buildings have underground cellars for storing food and other supplies for winter. In a pinch, mice often seek shelter inside these cellars for prolonged periods during Grimalkin raids.
+***
+### 20 Apr 2024
+The capital city of any Mousekin Kingdom is typically named Arcadia, in reference to the Greek mythological concept of pastorialism and harmony with nature. 
+
+To date, historians and anthropologists in the the United Colonial Federation and the greater Pleiades star cluster have been unable to explain why an independently-evolved race of sentient mice with limited human contact have adopted such concepts and terms.
+
+And ironically, these Arcadia(s) are typically are amongst the most heavily developed, industrialized and populated cities in Mousekin Kingdoms.
+***
+### 27 Apr 2024
+Silver coins are the primary currency of various Mousekin Kingdoms, and are typically minted with the portait of the reigning Mousekin King on the obverse (heads) side and a crown symbol on the reverse (tails side). Gold coins of similar design mainly used for conveniently transporting large amounts of their equivalent value in silver, with the gold:silver exchange rate varying greatly between different Kingdoms, ranging from 1:5 to :1:20 depending on economic conditions.
+
+Independent Towns deal exclusively in silver coins, with the wreath-and-star symbol on the obverse side and the nominal numerical value on the reverse. This, of course, can cause confusion when deciding which side of a coin from the Kingdom and Independents are considered heads or tails.
+
+Due to differences in how Mousekins and ~~smoothskins~~ humans perceive the monetary value / buying power of a typical silver coin, Mousekin goods are priced lower than the equivalent human goods. Many savvy and unscrupulous human traders with a keen understanding of Mousekin economics would often exploit Mousekin naivety and ignorance of the outside world by buying Mousekin goods at Mousekin market prices, then reselling them to human factions at human prices for massive profit.
+***
+### 4 May 2024
+The Death Blossom is a Floral Guardian sword technique where a single mouse armed with a shortsword rapidly slashes all enemies immediately surrounding them multiple times, with the trajectory of the tip of the sword tracing a three-dimensional outline of individual petals from a imaginary giant Gardenia flower. It is often claimed that a perfectly-executed Death Blossom results in the surrounding enemies experiencing a brief sensation of pure ecstasy, before dying painlessly from multiple slash wounds and massive blood loss.
+
+Only a handful of Elite Guardeners in every generation have been able to fully master the technique.
+***
+### 11 May 2024
+Mousekins in the United Colonial Federation celebrate Federation Day by making and eating tacos.
+
+The origins of this tradition can be traced back to the days of the first iteration of the UCF some two thousand years ago from the present day (55xx AD), shortly after an off-world UCF Marine Corps expeditionary unit (MEU) established early relations with a village from a Mousekin Kingdom on an non-aligned planet. At the time, Replimat-style food replicators were still in their infancy, and most MEUs chiefly subsisted on a combination of MREs and field kitchens serving hot food made from locally-sourced produce, with many Marines looking forward to the traditional Friday night cookout. 
+
+One Friday night cookout coincided with the 3rd Battalion, 1st Marine's now-regular visits to the Mousekin community of Parsleyborough, and having purchased a large quantity of local corn from the village earlier than week, the Marines decided to make tacos out of corn tortillas as a quick, easy meal for all the participants.
+
+The Mousekin villagers quickly became impressed with the (unusual to them) combination of fresh salad, shredded meat on a flatbread made with an otherwise less-desired staple crop (corn), its reasonable portion sizes and appeal to mice of all social classes. After Mousekins formally joined the UCF some time in 32xx AD, the tradition stuck.
+***
+### 18 May 2024
+Mousekin Wedding Traditions:
+- Weddings are officiated by the local priest, bishop or cardinal at a church, flower garden or even the local tavern, depending on the number of attendees or wealth of the couple.
+- Middle, upper-class and noble Mousekin grooms typically wear their best Sunday churchgoing outfits or suits of any color, while brides wear white wedding gowns without veils. Peasants generally make do with the cleanest, neatest set of work clothes that they own.
+- Both the groom and bride wear flower crowns on the day of their wedding.
+- Newlywed couples end their wedding vows with a promise to "grow the biggest and most beautiful garden together", which is then affirmed by the wedding guests present.
+- While cake is also served at (more affluent) weddings, most guests look forward to the communal sharing of a pile of freshly-roasted nuts kept hot on a heated pan; the bigger the nut pile, the more generous the couple is perceived to be. Needless to say, the newlyweds get their first pick / paw-scoopful of nuts from the pile.
+- Elopement and _prima nocta_ are not practiced in Mousekin societies, as martial unions are considered to be particularly sacred.
+- Local feudal lords may charge a merchet or "fine" on the couple as "compensation" for the "loss" of a serf or worker to marriage, although nowadays the actual amount paid is merely symbolic, and a few charitable nobles often forgo the merchet entirely in exchange for simply be allowed to join the wedding reception and partake in the communal roasted nut pile. It is also legally possible to not pay the merchet, although this can be perceived as a mild insult, and feudal lords are often less willing to help couples in distress if they had previously refused to pay.
+***
+### 25 May 2024
+Like most medieval/feudal societies, Mousekins lack a centralized postal service, resulting in varying speed and quality of communications:
+- Within settlements, villagers may ask young children (or household pet Pudgemice) to directly deliver letters to the intended recipient.
+- Most commoners and middle-class citizens can only afford to pay passing merchants to deliver letters and parcels to the next settlement on their route, with delivery times ranging from days to weeks. Merchants meeting each other in town may trade bags of letters if their own routes do not pass the intended destination, a process that often includes mutual haggling of handling fees.
+- Guardeners, Knights and Nobles have dedicated messengers riding to deliver messages directly on Cavy-back.
+- For urgent and confidential communications over long distances, messenger pigeons are used, but these are typically only available to Knight Commanders, Ambassadors, Spies,  senior Mousekin clergy and Royalty.
+***
+### 1 Jun 2024
+The all-female Order of Floral Guardians (Guardeners) typically recruit young girls to join their ranks by offering blessings to the infant daughters of new Mousekin mothers, who then are given the choice to leave home at the age of 10 to join the order.
+
+Peasant families struggling to feed many Mouselings often offer up their own daughters, as life in the order is relatively more comfortable than toiling in the fields, and being a Guardener also greatly improves a Mousekin maiden's marriage prospects. 
+
+Noble families typically receive Guardener blessings for their daughters purely for bragging rights, although some noble families have found it convenient to foist unmarriageable or troublesome daughters onto the Order, should a nunnery not suffice.
+
+While there is no stigma for Guardeners to take on lovers, they are required to retire from the Order and return to civilian life upon marriage or pregnancy.
+***
+### 8 Jun 2024
+As Mousekin trade routes are almost exclusively land-based, Mousekins have gotten very good at constructing bridges - ranging from simple ropeways and wooden spans to monumental stone arch crossings.
+***
+### 15 Jun 2024
+For some inexplicable reason, every Mousekin Kingdom (including neighboring or rival Kingdoms) has a capital city named Arcadia, a fortress named Whitefur's Keep and a town called Cloverbury where "authentic" versions of their namesake cheese originate from.
+***
+### 22 Jun 2024
+Unlike ~~smoothskins~~ humans, Mousekins regard 13 as an auspicious number for two reasons:
+- The letter M for Mousekin is the 13th letter of the Mousekin/English alphabet.
+- Valerian the Wise had thirteen disciples, and in contrast to Christianity's Jesus and Judas, Valerian's thirteenth disciple was his favorite and most loyal disciple (this description is, however, considered controversial according to official Mousekin Church doctrine, as said thirteenth disciple went on to found the Devotionist sect of Mousekin religion).
+***
+### 29 Jun 2024
+Hospitality of guests is sacred in Mousekin territories.
+
+Human and other non-Mousekin travellers who pass by Mousekin villages often speak fondly of the hearty, rustic meals, refreshing lager and attentive service offered at mouse taverns, and somewhat less fondly of the (understandably) small beds and cramped rooms.
+***
+### 6 Jul 2024
+Mousekin root cellars for food storage evolved from early burrows originally used as shelter by proto-Mousekins. 
+
+As most Mousekin civilizations developed over generations, mice generally moved to above-ground abodes, although a few pockets of rodent communities in mountainous region still reside in hobbit-hole like burrows.
+***
+### 13 Jul 2024
+One does not squeak of The Great Potato Famine.
+***
+### 20 Jul 2024
+Crispy roast potatoes are the Mousekin equivalent to human french fries, commonly served as an accompaniment to lager at taverns in prosperous villages and towns, where innkeepers could afford the suet required for the frying process.
+
+Potatoes are washed, peeled, diced, and boiled to roughen the surfaces, then repeatedly drizzled with molten suet and roasted in a cast-iron pan over a fire multiple times until they become very, very crisp, before finally being seasoned liberally with salt from underground mines.
+
+The perfect piece of Mousekin crispy roast potato should be crunchy and brittle as glass on the outside, while soft and fluffy on the inside.
+***
+### 27 Jul 2024
+The Countryside Cookout is a festival unique to Independent Mousekin towns, where participants communally prepare and share barbecued meat and roast vegetables. 
+
+Being able to freely enjoy meat dishes is seen as an act of defiance towards the repressive policies of the feudal Mousekin Kingdom.
+***
+### 3 Aug 2024
+The recent (within the past 50 years) development of moveable type printing using metal letters has  widely increased the availability of books and other literature in Mousekin societies; prior to this, Mousekin books were transcribed and illuminated (illustrated) by hand.
+
+However, this proliferation of literature has been stymied by the Kingdom’s repressive policies: printing houses in the Kingdom are assigned a full time Royal Censor, and any merchants travelling between towns have their wares inspected, all to prevent the spread of anti-Royalist propaganda leaflets from the Independent Town's own unregulated printing presses.
+***
+### 10 Aug 2024
+While Mousekins in Independent Towns reject the formal, repressive authority of the Kingdom's Mousekin Church, worship of Valerian the Wise is still permitted, with priests in Indy Towns continuing to preach to their congregations.
+***
+### 17 Aug 2024
+Mousekin Kingdom military strategies are primarily based on set-piece battles and besieging towns/fortresses, with a few Knight Commanders occasionally making use of the Nutcracker (Pincer) maneuver.
+
+Independent Town Mousekin soldiers prefer ambushes, skirmishes and other guerrilla warfare tactics, which are frequently decried as being dishonorable by Mousekin Kingdom standards.
+***
+### 24 Aug 2024
+In human-majority towns with small Mousekin populations, a common schoolyard chant that human children use to taunt Mousekin children is: "_Mousie-kin, mousie-kin, mousie mousie mousie-kin!_"
+***
+### 31 Aug 2024
+Nearly all Mousekin orphanages are based in major Mousekin towns, and run by nuns from the local Mousekin church.
+
+Children raised in such orphanages are more likely to retain a functional level of literacy compared with non-orphans attending regular schools, and many often go on to join the clergy.
+***
+### 7 Sep 2024
+Despite their reputation amongst humans as "filthy rats", Mousekins (like most non-sapient rodents) actually pride themselves on cleanliness and hygiene, and would bathe at least once every 1~2 days.
+- Peasants and laborers would simply rinse themselves off in a nearby stream.
+- Middle-class mice, clergy and more fortunate farmers would have wooden hot tubs in their houses and cottages, stoked by wood or charcoal fires.
+- Bustling towns with crafting guilds or large population of workers often have public bathhouses, where mice can cleanse, relax and socialize after a hard day's work.
+- Nobles and royalty get to enjoy the luxury of copper or bronze bathtubs, either heated by carefully-stoked fires or periodically replenished with pitchers of hot water brought by servants.
+
+(EXTRA: in Guardener chapters, the Lodge Mother always bathes first, followed by any senior or Elite Guardeners, then rank-and-file Guardeners. Apprentice Guardeners are required to constantly stoke the fires heating the wooden tubs, and then once all the ordained Guardeners have finished bathing, the fires are extinguished to save money on fuel, and only then would the Apprentices get to bathe in gradually lukewarm bathwater)
+***
+### 14 Sep 2024
+For reasons that continue to mystify UCF anthropologists to this day, Mousekins from Independent Mousekin towns speak with an accent reminiscent of Southern U.S. English from Old Earth.
+***
+### 21 Sep 2024
+The Book of Valerian is the Mousekin equivalent to the Christian Bible, and is divided into thirteen chapters, each written from the viewpoint of Valerian the Wise's disciples and based on their experiences and interpretations of the sage's wisdom.
+
+The thirteenth and final chapter was written by Valerian’s (allegedly) favourite disciple, a knight who was originally tasked by an early Mousekin King to kill Valerian, and is considered somewhat controversial amongst Mousekin worshippers:
+- Most Mousekin with the Pious affinity, as well as priests, tend to skip the last chapter when self-studying the scripture or conducting sermons.
+- Devotionists regard the thirteenth disciple as the founder of their sect, and from studying his chapter believe that Valerian's teachings in all preceding chapters should not be taken literally.
+- Inquisitionists would rather tear out the thirteenth chapter altogether, but since defacing The Book of Valerian is considered extremely blasphemous, they have settled with dying the offensive chapter with red ink, so that they can avoid it during regular self-study, but consult its contents to help with their persecution of Devotionists and other "heretics".
+***
+### 28 Sep 2024
+Whitefur's Keep is the primary military fortress / headquarters of a/the Mousekin Kingdom, named after Sir Cypress Whitefur, a legendary Mousekin Knight Commander and Lord Protector of yore.
+
+The fortress is situated on a rocky hill to discourage undermining, and has the classic design of a inner bailey surrounded by battlements and a moat. Foot soldiers are trained, equipped and housed in barracks inside the battlements, while knights and squires are afforded quarters further inside the inner bailey. The Mouseketeer corps is also primarily headquartered at Whitefur's Keep, although a sizeable contigent is also maintained at the royal capital of Arcadia.
+
+Defenses include an array of onagers and trebuchets behind the outer walls, as well as crossbow ports and murder holes, which have been supplemented by the addition of the newly-developed gunpowder cannons in recent years.
+***
+### 5 Oct 2024
+Due to their squeaky voices, childlike enthusiasm and a tendency to be easily distressed over small matters, Mousekins have an unfortunate reputation amongst humans as "crybabies".
+***
+### 12 Oct 2024
+Mousekins use a variant of Old Earth Imperial system of measurement (e.g. inches, feet, miles, pounds, gallons, tons, ounces, etc.), but scaled differently and somewhat inconsistently compared with their human equivalents. 
+
+This has caused many problems when Mousekins interact with human factions, as the mice steadfastly believe everyone else uses the same system of measurement as they do. Furthermore, it has also been surmised that a misinterpretation over border positions and buffer zone sizes is the root cause of the centuries-long conflict between Mousekins and Grimalkins.
+***
+### 19 Oct 2024
+The scant few* Mousekins who live outside the Kingdom in predominantly-human settlements have a reputation for exceptional honesty, hospitality and industriousness, despite prejudice from non-Mousekins.
+
+Mousekin men in human towns tend to ply their trade as craftsmen of intricate goods, while Mousekin women and girls in similar circumstances are typically seamstresses, or live-in servants to human masters.
+
+*Excluding the sizeable Mousekin population in the multispecies United Colonial Federation
+***
+### 26 Oct 2024
+A Mousekin Kingdom's army generally operates in conventional line formations and typically consists of:
+- A single Knight Commander responsible for the campaign
+- 1~3 dedicated calvary units of mounted knights
+- Several mixed groups of pikemen and crossbowmen led by individual knights
+
+Depending on circumstances, they may be augmented by:
+- A detachment of musket-armed Mouseketeers
+- Trebuchets, onagers and other siege / indirect fire units
+- Peasant militia drafted from local villages, and led either by a newly-ordained knight, older (17~18 yo) squire or village mayor/headsman
+
+On the other hand, Independent Town Mousekin soldiers typically operate in small independent squads and make use of skirmish tactics, and are much less likely to rout if key leaders are killed or incapacitated.
+***
+### 2 Nov 2024
+Due to their medieval and pre-industrial tech level, Mousekins do not have access to photography. Instead, they rely on sketches and oil paintings to capture the visages of family, friends, and other important individuals.
+
+While wealthy Mousekin landowners can commission skilled artists and arrange week-long sessions to paint formal portraits, most middle-class Mousekins pay for the services of travelling portrait painters passing through town at the time, who can turn out paintings of individuals in 20~30 minutes, or larger groups in a couple of hours.
+
+As these portraits are often the only way to remember distant relatives and long-departed ancestors, they are greatly treasured by working-class mice, who may often sacrifice an entire month's wages just to afford a single postcard-sized portrait.
+***
+### 9 Nov 2024
+In both the Mousekin Kingdom and Indy Towns, Chonko Nut Brew is always served hot and "neat" - i.e. no added ingredients, like a short black or plain espresso coffee.
+
+Meanwhile, Mousekins in the United Colonial Federation (especially the younger generation) have begun emulating human Caffè latte by adding steamed milk to their Chonko Nut Brews, and even serving iced Chonko Nut Lattes - often to the outrage of ardent traditionalists.
+***
+### 16 Nov 2024
+While the vast majority of humanoid sapient species perceive Mousekin voices as squeaky and childlike, several xenoanthropology studies found that those from the United Colonial Federation (UCF) tend to perceive the same nominal Mousekin voices to be at least one octave lower.
+
+One decades-long study conducted on new immigrants to the UCF suggests that on average, this change in the perception of Mousekin voices occurs after 2~3 years of regular contact with a Mousekin (I.e. at least 1~2 interactions of at least 5 min duration per day).
+
+A similar study, conducted in several non-UCF human-majority settlements with significant Mousekin expatriate communities, show no statistically significant change in Mousekin voice octave perception.
+***
+### 23 Nov 2024
+Mousekins are (thankfully) immune to hayfever, and do not suffer from pollen allergies.
+
+Xenobiologists haven't yet figured out why this is the case, however.
+***
+### 30 Nov 2024
+Unlike Guardeners, female Mousekin Knights and Knight Commanders can publicly court, marry and even have children while retaining their status and duties as Knights.
+
+Female Mousekin Knights typically end up marrying fellow male Knights, as most male nobles are reluctant to have "unfeminine" wives.
+***
+### 7 Dec 2024
+The children of Knights or Knight Commanders in the Mousekin Kingdom, who themselves go on to become squires on the path to knighthood, are traditionally prohibited from apprenticing under their own parent(s) or any relatives once removed.
+***
+### 14 Dec 2024
+When a Mousekin opens a new store or starts a new business, family, friends and other nearby shops would commemorate the occassion by pooling money together to buy floral bouquets and arrangements, to be placed outside the new premises.
+
+It is often said that the more bouquets there are, the more successful the venture will be.
+***
+### 21 Dec 2024 (Christmas Edition)
+The Mousekin equivalent of Christmas is the Tree Festival, held during Winter near the end of the calendar year.
+
+As part of the celebrations, villagers find the biggest pine tree from the nearby forest, temporarily transplant it into the Town Square, and decorate it with ribbons, pine cones and other ornaments. The tree symbolizes endurance during winter and other times of hardship.
+
+Villagers may then spend up to a week feasting, drinking mulled wine and mead, singing and dancing, as well as occasionally exchanging gifts. 
+
+On the final night of celebrations, a special cake may be served, with a single Chonko nut hidden within one of the slices. Whoever gets the slice containing the nut is temporarily crowned the Lord of Mischief for the night, giving them the authority to issue silly decrees or impose penalties on other villagers (such as demanding the prettiest unmarried lad / lass to kiss them on the cheek, have all the men in the village wear their pants on their heads for the rest of the night, or having a consenting local lord / lady perform an embarrassing dance routine or pratfall)
+
+At the end of the celebrations, the tree is returned to its rightful place in the forest, and replanted.
+
+Meanwhile, Nobles and Royalty would typically have a their own designated tree within their estates, decorated with gold and silver embroidered ribbons and baubles. Guests are invited to elaborate banquets and dance parties, with hosts seeking to outdo each other every year.
+***
+### 28 Dec 2024
+Most Mousekin citizens in the multi-species United Colonial Federation (especially those in older generations and new migrants) habitually vote for Mousekin candidates in presidential, planetary governor and senatorial elections.
+
+Political pundits have theorized that this is due to a sense of familiarity and (perceived) shared values for micefolk compared with non-Mousekin candidates.
+***
+### 4 Jan 2025
+Mousekin Brigands have little use for funerals.
+
+Once a gang member dies, anything of value is stripped from the body and divided amongst the living, before the deceased is unceremoniously buried in an unmarked grave.
+***
+### 11 Jan 2025
+_Pine and Juniper_ is a traditional puppet show popular with Mousekin townsfolk, analogous to _Punch and Judy_ from Old Earth.
+
+The performances are simple comedic skits depicting various martial misunderstandings involving the well-meaning but bumbling Mousekin carpenter Pine, his harridan wife Juniper, as well as a host of unnamed stock characters like the portly Magistrate, the brave knight, the pretty Guardener, the cowardly criminal and the hungry giant cavy. These predictably lead to slapstick domestic violence (often in the form of Juniper chasing Pine while attacking him with a rolling pin), and are almost always resolved with Pine mollifying his wife with a bouquet of (real) flowers.
+
+A single puppeteer would narrate the story while also controlling and providing voices for various puppets, while the puppeteer's apprentices would help corral audiences to performances, collect admission silver, and play musical accompaniments.
+
+Audiences are encouraged to participate by shouting warnings to Pine, Juniper and/or any of the other characters.
+***
+### 18 Jan 2025
+The Mousekin King often declared various forests and meadows to be Royal Forests (and thus off-limits to commoners), so that he, the Mousekin Royal Family and favored nobles may hunt game at their own leisure.
+
+This very act was what sparked the earliest rebellions that led to the founding of the first Independent Mousekin towns.
+***
+### 25 Jan 2025
+Unlike humans, most Mousekins don't have a tradition/culture of owning cats and dogs as pets, and pudgemice are too cute / weak to be able to take on roles analogous to guard dogs or hunting hounds.
+
+A few Mousekin nobles have attempted to tame cats as exotic pets - with predictably tragic results.
+***
+### 1 Feb 2025
+Mousekin Guardeners in a chapter/lodge are ranked purely by seniority - the Lodge Mother, for example, is always the oldest Guardener of the chapter.
+***
+### 8 Feb 2025
+Mousekin civilizations and societies have been found spread across hundreds of planets in the Pleiades Star Cluster, despite the vast majority (99.9%) of them never achieving interstellar flight or any level of technology beyond medieval and pre-industrial levels.
+
+Genetic analysis of sample populations of Mousekins from different star systems have shown negligible variation in the base Mousekin genome, and along with a near-identical belief in the Word of Valerian ideology, there is strong evidence that all Mousekin populations share a common ancestry, rather than resulting from the convergent evolution of various unrelated rodentkind species.
+
+Federation xenobiologists, anthropologists and historians have suggested that throughout history, various Mousekin populations have been displaced to other planets and star systems by means beyond the predominantly-medieval species' technological capabilities. This, combined with various traditional Mousekin folklore and cautionary tales about travellers never finding their way home after sheltering from storms in "mysterious caverns", has led to the theory that various settler caravans may have accidentally stowed away on faster-than-light (FTL) transport spacecraft that temporarily made planetfall to pick up cargo or effect repairs.
+***
+### 15 Feb 2025
+As a sign of affection, Mousekin couples sitting or standing together may entwine the tips of their tails together, or even have them form two halves of a heart shape.
+***
+### 22 Feb 2025
+Certain beverages have been associated with certain social classes in feudal Mousekin societies:
+- Lager and mead are associated with peasants and other working-class commoners
+- Chonko nut brew (coffee) is associated with middle-class professionals
+- Floral teas, fruit tisanes and wine are associated with upper class and nobility
+
+Exceptions to this generalization include the middle-class Guardeners (who prefer floral teas), and Knights (who prefer lager) - even the seniormost Knight Commanders and the Lord Protector himself usually call for squires to fetch them a cold mug from time to time.
+***
+### 1 Mar 2025
+Mousekin chess is mostly similar to ~~smoothskin~~ human chess, albeit with the Rooks replaced with Guardeners.
+
+Guardener pieces hop and attack only along one diagonal square at a time, rather than horizontally and vertically like Rooks in human chess - such moves are described as "flower moves".
+***
+### 8 Mar 2025
+In Independent Mousekin towns, root beer is a popular non-alcoholic carbonated drink, and commonly brewed from various medicinal herbs and spices. It has been described by many passing visitors as being "bubbly, cloying...and happy."
+***
+### 15 Mar 2025
+The Mousekin Kingdom's military is organized into five main armies: Capital, North, South, East, and West.
+
+Each army is responsible for enforcing security over their respective groupings of regions, and comprise of varying numbers/groupings of pikemen, crossbowmen and knights, all led by a veteran Knight Commander. At the Mousekin King's discretion, the elite Mouseketeer (musketeer) corps may be temporarily attached to a given army. Lesser known personnel include siege engineers responsible for operating siege engines and maintaining fortifications, while siege miners/tunnelers are generally recruited temporarily from pikemen. 
+
+Guardeners from the Order of Floral Guardians are primarily focused on protecting the flower gardens of the kingdom, but can be attached as auxiliaries to an army on campaign.
+
+High ranking Mousekin nobles such as Dukes and Marquesses are encouraged maintain their own peasant militias and retinues, to further augment the kingdom's armies in times of war, although historically there have been documented occasions where feuding nobles have ordered skirmishes into each others' holdings, necessitating intervention by the actual army.
+***
+### 22 Mar 2025
+While pudgemice are the preferred pet species for companionship, some Mousekins (especially landowners and nobles) also keep beagles as hunting and guard dogs.
+
+(Courtesy of Zairya from Discord)
+***
+### 29 Mar 2025
+Impersonating a Mousekin Guardener is considered a very heinous crime.
+
+While there have been no records (official or oral) of a Guardener turning traitor to the Order or the Kingdom as a whole, female Mousekin brigands have sometimes resorted to disguising themselves as wounded or lost Guardeners, to lure unsuspecting caravans into being ambushed by their male comrades.
+
+Female brigands caught impersonating Guardeners are separated from other brigands and handed over to the Order of Floral Guardians, where they are subsequently dealt with..._very harshly_.
+***
+### 5 Apr 2025
+Child slavery is considered acceptable in the feudal Mousekin Kingdoms, with most Mousekin citizens justifying it with beliefs such as "they were runaways", "they were criminals deserving punishment" etc.
+***
+### 12 Apr 2025
+Guardeners permanently crippled in the line of duty and Apprentice Guardeners who fail to become ordained by the age of 18 are relegated to administrative and support duties in the Grand Floral Lodge, such as looking after flowers in the nursery, compiling and updating copies of the Great Book of Flowers, and maintaining the grounds and facilities of the Lodge.
+
+Meanwhile, elderly Guardeners who can no longer actively defend the flower gardens of the Kingdom are granted retirement within the Grand Floral Lodge, where they are consulted for their wisdom by future generations of Guardeners; in practice, many retired Guardeners pass away shortly after their formal retirement.
+
+All that being said, the Mother Superior of the Order of Floral Guardians must still being physically capable of combat in order to retain leadership of the Order.
+***
+### 19 Apr 2025
+Traditional Mousekin village dances typically entail mice standing in a circle or square, with women on the outside and men on the inside; each temporary couple would dance by bending one's knees, clapping each others' hands, make small kicking/shuffling movements with their feet, making contact with each others' ears, or twirling on the spot etc., before the women move one position clockwise to change partners.
+
+Noble Mousekin dances are usually between couples, and are performed like a very primitive form of the classic Waltz (due to the Mousekin anatomy not being conducive to the conventional closed position of partners holding each other's bodies).
+***
+### 26 Apr 2025
+It is considered socially acceptable in Mousekin societies to openly express negative emotions by crying.
+
+Unfortunately, this has earned the race a reputation of being "crybabies".
+***
+### 3 May 2025
+While lesser in importance compared to their ears, Mousekins regard the whiteness of their body fur as an indicator of social standing - dirty, matted fur is despised for its association with backbreaking labor in the fields, while clean and well-groomed white fur is coveted by the middle and upper classes for its association with civilization, comfort, and luxury.
+
+Some nobles have even resorted to applying lead-based skin- and fur-whitening makeup or engaging in blood-letting to further enhance the whiteness of their complexion - often with detrimental or even fatal results.
+***
+### 10 May 2025
+Giant Cavies typically live up to 60 years, comparable to Mousekin lifetimes of 80~100 years, and due to the close bonds they form with their owners, a common saying is that "Giant Cavies are for life".
+
+Such the the bond between master and steed, that there have been cases where cavies can die of grief or "a broken heart" shortly after their Mousekin master passes away.
+***
+### 17 May 2025
+Mouselings (young Mousekin children) generally dislike dwarf cabbages (Brussels Sprouts for humans) and green bell peppers due to their mildly bitter and grassy tastes.
+***
+### 24 May 2025
+Unlike the Medieval English on Old Earth, medieval Mousekins readily make use of tomatoes in their cuisine, especially in stews and soups for the commoner and middle classes, and salads for the upper classes.
+
+Mousekin nobility have thus far repeatedly failed to make the connection between lead being leached from their pewterware by the acidic juices of tomatoes, and symptoms of lead poisoning.
+***
+### 31 May 2025
+Mousekins never name their children after their parents, so one would never encounter, for example, an Oak Longstrider Jr. or Aspen Whitepaw III.
+
+In the rare case where a Mouseling boy is named after a still-living grandfather, Young and Old are used as prefixes to their names in casual conversation (e.g. Young Beech is assumed to be the grandson of Old Beech). The Young prefix is often retained long after the grandfather passes away, especially if said grandfather was prominent or influential in the community.
+
+Mouseling girls are never named after their grandmothers, but may be named after great-grandmothers or any older non-direct female relatives; the Young and Old prefixes are never used for girls/women.
