@@ -419,3 +419,13 @@ Mousekins never name their children after their parents, so one would never enco
 In the rare case where a Mouseling boy is named after a still-living grandfather, Young and Old are used as prefixes to their names in casual conversation (e.g. Young Beech is assumed to be the grandson of Old Beech). The Young prefix is often retained long after the grandfather passes away, especially if said grandfather was prominent or influential in the community.
 
 Mouseling girls are never named after their grandmothers, but may be named after great-grandmothers or any older non-direct female relatives; the Young and Old prefixes are never used for girls/women.
+***
+### 7 Jun 2025 - Pride Month Edition
+
+Mousekin Kingdoms tend to have very traditional "family values", so officially homosexuality is frowned upon.
+
+In practice, however, there are plenty of cases of gay Mousekin knights or lesbian Mousekin Guardeners, but they are forced to keep their relationships secret, lest they come under scrutiny by the Inquisition. In particular, lesbian Guardeners would simply pass themselves off as "very close friends", which mollifies most Mousekins in general, while a few close trusted associates privy to their secret would simply look the other way.
+
+As for the Independent Mousekin Towns, homosexuality or passing as other genders are considere personal, private matters, as the community as a whole is more focused on self-sufficiency and survival against the Kingdom's forces.
+
+Meanwhile, Mousekins in the multispecies United Colonial Federation enjoy full LGBTQ+ rights, with gender-affirming surgery and genetic resequencing available as part of the universal healthcare policy available to all citizens.
