@@ -420,7 +420,7 @@ In the rare case where a Mouseling boy is named after a still-living grandfather
 
 Mouseling girls are never named after their grandmothers, but may be named after great-grandmothers or any older non-direct female relatives; the Young and Old prefixes are never used for girls/women.
 ***
-### 7 Jun 2025 - Pride Month Edition
+### 7 Jun 2025 (Pride Month Edition)
 
 Mousekin Kingdoms tend to have very traditional "family values", so officially homosexuality is frowned upon.
 
