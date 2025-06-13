@@ -429,3 +429,8 @@ In practice, however, there are plenty of cases of gay Mousekin knights or lesbi
 As for the Independent Mousekin Towns, homosexuality or passing as other genders are considere personal, private matters, as the community as a whole is more focused on self-sufficiency and survival against the Kingdom's forces.
 
 Meanwhile, Mousekins in the multispecies United Colonial Federation enjoy full LGBTQ+ rights, with gender-affirming surgery and genetic resequencing available as part of the universal healthcare policy available to all citizens.
+***
+### 14 Jun 2025
+When a Mousekin craftsman completes their apprenticeship and becomes a journeyman, they wear a journeyman's tablet - a small flat medallion-sized sheet of brass tied to a string loop, engraved with their name, date of birth, their master's name, start and end years, and the village/town/city of their apprenticeship - around their neck, to indicate their qualification in their chosen trade (e.g. smithing, carpentry, masonry, tailoring).
+
+Journeymen who go on to work for other masters or crafting guilds get their masters'/guilds' seals embossed on their tablet, which serve as both a record of employment and professional endorsement. Those with endorsements from reputable masters or guilds are highly sought after for their expertise.
