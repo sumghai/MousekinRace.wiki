@@ -261,7 +261,7 @@ Meanwhile, Mousekins in the United Colonial Federation (especially the younger g
 #### 16 Nov 2024
 While the vast majority of humanoid sapient species perceive Mousekin voices as squeaky and childlike, several xenoanthropology studies found that those from the United Colonial Federation (UCF) tend to perceive the same nominal Mousekin voices to be at least one octave lower.
 
-One decades-long study conducted on new immigrants to the UCF suggests that on average, this change in the perception of Mousekin voices occurs after 2~3 years of regular contact with a Mousekin (I.e. at least 1~2 interactions of at least 5 min duration per day).
+One decades-long study conducted on new immigrants to the UCF suggests that on average, this change in the perception of Mousekin voices occurs after 2\~3 years of regular contact with a Mousekin (I.e. at least 1\~2 interactions of at least 5 min duration per day).
 
 A similar study, conducted in several non-UCF human-majority settlements with significant Mousekin expatriate communities, show no statistically significant change in Mousekin voice octave perception.
 ***
