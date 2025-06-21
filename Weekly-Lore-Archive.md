@@ -434,3 +434,16 @@ Meanwhile, Mousekins in the multispecies United Colonial Federation enjoy full L
 When a Mousekin craftsman completes their apprenticeship and becomes a journeyman, they wear a journeyman's tablet - a small flat medallion-sized sheet of brass tied to a string loop, engraved with their name, date of birth, their master's name, start and end years, and the village/town/city of their apprenticeship - around their neck, to indicate their qualification in their chosen trade (e.g. smithing, carpentry, masonry, tailoring).
 
 Journeymen who go on to work for other masters or crafting guilds get their masters'/guilds' seals embossed on their tablet, which serve as both a record of employment and professional endorsement. Those with endorsements from reputable masters or guilds are highly sought after for their expertise.
+***
+#### 21 Jun 2025
+When a new Mousekin village is established, the very first building to be erected is the Town Hall, which serves as the initial temporary dormitory shelter and storehouse for the new settlers, before gradually transitioning into an indoor meeting place once proper housing is available.
+
+Town halls typically include:
+- A Great Hall, for hosting meetings, debates, trials, and parties
+- A meeting room and lounge, where the mayor/headsman discuss policies with other village elders
+- A small kitchen and pantry, for catering the meeting/lounge room
+- Offices for the mayor/headsman and the magistrate
+- A vault or saferoom, for holding taxes collected on behalf of the local feudal lord and the Royal Treasury
+- The Town Archives, which record the births, marriages, immigration and deaths of villagers
+- Miscellaneous storerooms
+- The mayor/headsman's private residence, located on the highest floor of the building and fully self-contained with all amenities (kitchen, dining, fire-heated wooden washtub, privy, bedrooms for family members)
