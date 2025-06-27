@@ -447,3 +447,10 @@ Town halls typically include:
 - The Town Archives, which record the births, marriages, immigration and deaths of villagers
 - Miscellaneous storerooms
 - The mayor/headsman's private residence, located on the highest floor of the building and fully self-contained with all amenities (kitchen, dining, fire-heated wooden washtub, privy, bedrooms for family members)
+***
+#### 28 Jun 2025
+Mousekin Kingdom settlements are subject to a system of double taxation, where everyone pays one set of taxes to the local lord (a combination of silver and/or specific goods/products of the individual's own profession), and another to Royal Tax Collectors (silver only).
+
+This arrangement was borne out of successive Mousekin Kings having a distrust of governing nobles, who often deliberately under-report collected tax in order to minimise their own contributions to the Royal Treasury.
+
+Mice in Independent Towns pay only one tax to the Councilors, which while mollifying the free townsfolk, generally constrains what councilors can fund for the continued well-being of their settlement.
