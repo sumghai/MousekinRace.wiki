@@ -454,3 +454,8 @@ Mousekin Kingdom settlements are subject to a system of double taxation, where e
 This arrangement was borne out of successive Mousekin Kings having a distrust of governing nobles, who often deliberately under-report collected tax in order to minimise their own contributions to the Royal Treasury.
 
 Mice in Independent Towns pay only one tax to the Councilors, which while mollifying the free townsfolk, generally constrains what councilors can fund for the continued well-being of their settlement.
+***
+#### 5 Jul 2025
+Mousekins tend to involuntarily twitch their ears when they hear unusual noises.
+
+Xenobiologists and xenoanthroplogists believe this vestigal behaviour was originally used by primitive proto-Mousekins to warn each other of distant, potential dangers.
