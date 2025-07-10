@@ -90,3 +90,8 @@ A: Mousekins are anthropomorphic furry white mice, who naturally evolved into se
 
 #### Q: Will we see the Grimalkin Race someday?
 A: Yes, they're planned for a future update - the Grimalkins will be a non-playable race and faction of North Korea black cats, with Cold War-era industrial technology, and will mainly serve as an antagonist faction to the mice.
+
+***
+
+#### Q: Are there plans to add industrial/spacer Mousekin content?
+A: Yes, but only as optional expansions - the core Mousekin mod will continue to focus on the late-medieval to pre-industrial theme.
