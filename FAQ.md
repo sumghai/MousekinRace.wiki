@@ -5,6 +5,20 @@ The NPC factions, backstories and race mechanics provide the necessary cultural 
 
 ***
 
+#### Q: Can Mousekins wear non-Mousekin apparel?
+A: Yes!
+- Most base game and DLC apparel can be worn, and many have custom texture replacements for the Mousekin body type
+- For lore reasons, Mousekins are prohibited from wearing Imperial variants of powered armor from the Shattered Empire faction (Royalty DLC)
+- Third-party mod apparel are also automatically supported
+- Any apparel that does not have textures specifically for the Mousekin body type will default to using the human female body texture as a fallback
+
+***
+
+#### Q: Can Mousekins use non-Mousekin weapons?
+A: Yes! Although Mousekins have smaller paws than human hands, they should be able to operate all human weapons.
+
+***
+
 #### Q: Could you make this just a Biotech DLC xenotype, instead of a HAR race mod?
 A: To maximize availability to all players, I do not make make mods that are entirely locked behind paid DLCs, and so I will not be porting the race mod as an exclusively Biotech xenotype.
 
