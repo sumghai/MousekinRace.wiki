@@ -459,3 +459,8 @@ Mice in Independent Towns pay only one tax to the Councilors, which while mollif
 Mousekins tend to involuntarily twitch their ears when they hear unusual noises.
 
 Xenobiologists and xenoanthroplogists believe this vestigal behaviour was originally used by primitive proto-Mousekins to warn each other of distant, potential dangers.
+***
+#### 12 Jul 2025
+Mousekin cuisine places great importance on using produce that are "in season" as ingredients (e.g. leafy vegetables, berries and soft fruit in the spring and summer months, root vegetables and gourds in the autumn and winter months).
+
+Many Mousekin doctors even believe that various ailments among the wealthy and nobility are caused by frequently eating out-of-season food, despite a lack of scientific evidence.
