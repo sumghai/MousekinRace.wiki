@@ -12,7 +12,8 @@ The Mousekin Race mod comes with built-in compatibility for various official DLC
 |Mod|Details|
 |---|---|
 |[**[CAT] Show Hair With Hats or Hide All Hats**](https://steamcommunity.com/sharedfiles/filedetails/?id=2879080074)|• Compatible (SHWH patched to work correctly with Mousekin hooded apparel)|
-|[**[K]Extra Stone**](https://steamcommunity.com/sharedfiles/filedetails/?id=852103845)|• Flagstones and stone floor tiles from the mod can be used to pave Mousekin Town Squares|
+|[**[K]Extra Stone**](https://steamcommunity.com/sharedfiles/filedetails/?id=852103845)<br>[**[K]Extra Stone w/ Cupro's Textures**](https://steamcommunity.com/sharedfiles/filedetails/?id=1540276792)|• Flagstones and stone floor tiles from the mod can be used to pave Mousekin Town Squares|
+|[**Alpha Memes**](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814)|• Mousekin ideologies will not use random funeral precepts from this mod, for lore reasons|
 |[**Combat Extended**](https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044)|• Mousekins, animals, apparel and weapons all have built-in patches<br>• Mousekin ranged weapons require craftable Mousekin-specific ammunition<br>• Mousekins can wear some CE headgear, carry shields and backpacks<br>• Firecracker Rocket ammo is only craftable if the player has pledged allegiance to the Indy Town faction via the Faction Allegiance system|
 |[**Flowers (Continued)**](https://steamcommunity.com/sharedfiles/filedetails/?id=2025555200)|• Mousekin beehives will recognize flowers from this mod for honey and beeswax production<br>• Flowers: desired precept will count flowers from this mod towards garden requirements|
 |[**Gemstones**](https://steamcommunity.com/sharedfiles/filedetails/?id=2000801414)|• Mine Entrances have a small chance of spawning gemstones from this mod as bonus mining products|
