@@ -469,3 +469,8 @@ Many Mousekin doctors even believe that various ailments among the wealthy and n
 Mousekin consider slightly plump and chubby bodies to be the ideal beauty standard for both sexes of all ages, as this indicates health and virility/fertility for bearing many Mouselings.
 
 As such, even Mousekins living in human-majority societies are indifferent to the human ideal of slim(mer) bodies, especially in media and advertising.
+***
+#### 26 Jul 2025
+Due to a combination of cultural and religious precepts, Mousekins are generally discouraged from body modifications like tattoos, piercings and implants; however, the Mousekin Church has made exceptions for cloth ear and tail prostheses, recognizing the need to preserve the dignity of an otherwise-disfigured mouse.
+
+As such, earrings and other ear decorations are generally only associated with either Rodemani nomads or uncivilized Mousekin brigands.
