@@ -474,3 +474,8 @@ As such, even Mousekins living in human-majority societies are indifferent to th
 Due to a combination of cultural and religious precepts, Mousekins are generally discouraged from body modifications like tattoos, piercings and implants; however, the Mousekin Church has made exceptions for cloth ear and tail prostheses, recognizing the need to preserve the dignity of an otherwise-disfigured mouse.
 
 As such, earrings and other ear decorations are generally only associated with either Rodemani nomads or uncivilized Mousekin brigands.
+***
+#### 2 Aug 2025
+Rodemani Nomads wear gold earrings not only to attract the attention of other mice, but also to serve as payment for a proper burial in case the Rodemani dies alone in unfamiliar territory.  
+
+Furthermore, the nomads have been responsible for (indirectly) spreading the superstition among civilized Mousekin townsfolk that deadly curses and hauntings would befall any mouse who takes a dead Rodemani's earrings without fulfilling said obligation.
