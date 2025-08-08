@@ -479,3 +479,6 @@ As such, earrings and other ear decorations are generally only associated with e
 Rodemani Nomads wear gold earrings not only to attract the attention of other mice, but also to serve as payment for a proper burial in case the Rodemani dies alone in unfamiliar territory.  
 
 Furthermore, the nomads have been responsible for (indirectly) spreading the superstition among civilized Mousekin townsfolk that deadly curses and hauntings would befall any mouse who takes a dead Rodemani's earrings without fulfilling said obligation.
+****
+### 9 Aug 2025
+In the Mousekin Kingdom, the Order of Floral Guardians (Guardeners) are morally opposed to slavery, but for political reasons do not speak out against it. Furthermore, they are often tasked by local authorities to capture runaway slaves and those suspected of helping slaves escape to freedom outside the borders of the Kingdom.
