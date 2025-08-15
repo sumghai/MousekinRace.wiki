@@ -482,3 +482,6 @@ Furthermore, the nomads have been responsible for (indirectly) spreading the sup
 ****
 ### 9 Aug 2025
 In the Mousekin Kingdom, the Order of Floral Guardians (Guardeners) are morally opposed to slavery, but for political reasons do not speak out against it. Furthermore, they are often tasked by local authorities to capture runaway slaves and those suspected of helping slaves escape to freedom outside the borders of the Kingdom.
+****
+### 16 Aug 2025
+Mousekins prefer sleeping on bed mattresses that are soft enough to sink their bodies into, covered with thick blankets; xenoathropologists believe this is a holdover from proto-Mousekin nest-building behavior.
