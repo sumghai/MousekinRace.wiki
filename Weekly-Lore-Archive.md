@@ -480,13 +480,13 @@ Rodemani Nomads wear gold earrings not only to attract the attention of other mi
 
 Furthermore, the nomads have been responsible for (indirectly) spreading the superstition among civilized Mousekin townsfolk that deadly curses and hauntings would befall any mouse who takes a dead Rodemani's earrings without fulfilling said obligation.
 ****
-### 9 Aug 2025
+#### 9 Aug 2025
 In the Mousekin Kingdom, the Order of Floral Guardians (Guardeners) are morally opposed to slavery, but for political reasons do not speak out against it. Furthermore, they are often tasked by local authorities to capture runaway slaves and those suspected of helping slaves escape to freedom outside the borders of the Kingdom.
 ****
-### 16 Aug 2025
+#### 16 Aug 2025
 Mousekins prefer sleeping on bed mattresses that are soft enough to sink their bodies into, covered with thick blankets; xenoathropologists believe this is a holdover from proto-Mousekin nest-building behavior.
 ****
-### 23 Aug 2025
+#### 23 Aug 2025
 When a Guardener retires from the Order of Floral Guardeners following marriage or pregnancy, she is permitted to keep her uniform and sword, but is usually prohibited from wearing or carrying both in their new lives as wives and mothers.
 
 However, in the event of an imminent enemy attack, retired Guardeners may take up arms again, and regardless of their seniority at the time of their retirement, must place themselves under the direct command of an actively-serving Guardener Lodge Mother or Knight Commander overseeing defensive efforts.
