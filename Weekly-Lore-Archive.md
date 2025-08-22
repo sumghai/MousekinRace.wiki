@@ -485,3 +485,8 @@ In the Mousekin Kingdom, the Order of Floral Guardians (Guardeners) are morally 
 ****
 ### 16 Aug 2025
 Mousekins prefer sleeping on bed mattresses that are soft enough to sink their bodies into, covered with thick blankets; xenoathropologists believe this is a holdover from proto-Mousekin nest-building behavior.
+****
+### 23 Aug 2025
+When a Guardener retires from the Order of Floral Guardeners following marriage or pregnancy, she is permitted to keep her uniform and sword, but is usually prohibited from wearing or carrying both in their new lives as wives and mothers.
+
+However, in the event of an imminent enemy attack, retired Guardeners may take up arms again, and regardless of their seniority at the time of their retirement, must place themselves under the direct command of an actively-serving Guardener Lodge Mother or Knight Commander overseeing defensive efforts.
