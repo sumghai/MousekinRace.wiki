@@ -490,3 +490,8 @@ Mousekins prefer sleeping on bed mattresses that are soft enough to sink their b
 When a Guardener retires from the Order of Floral Guardeners following marriage or pregnancy, she is permitted to keep her uniform and sword, but is usually prohibited from wearing or carrying both in their new lives as wives and mothers.
 
 However, in the event of an imminent enemy attack, retired Guardeners may take up arms again, and regardless of their seniority at the time of their retirement, must place themselves under the direct command of an actively-serving Guardener Lodge Mother or Knight Commander overseeing defensive efforts.
+****
+#### 30 Aug 2025
+In Mousekin literature and storytelling, the Chivalric Romance is one of the most popular genres, with formulaic narratives depicting a (always male) Mousekin Knight accomplishing great deeds to ultimately win the heart of his beloved lady - be it a humble peasant girl, a spirited nobleman's daughter, or a dignified princess - and culminating in the Mousekin King bestowing land and titles upon the hero, allowing the new lord and lady to "live happily ever after". Such stories have inspired many young Mouseling boys to take up knighthood in service to the Kingdom.
+
+A more recent development is the Iron Flower subgenre, where the lady in question is a Floral Guardian (Guardener) with the wit and swordswomanship to match the knight's own, although to reinforce feudal Mousekin social norms, such stories always end with the Guardener retiring from her vows to marry the knight.
