@@ -495,3 +495,8 @@ However, in the event of an imminent enemy attack, retired Guardeners may take u
 In Mousekin literature and storytelling, the Chivalric Romance is one of the most popular genres, with formulaic narratives depicting a (always male) Mousekin Knight accomplishing great deeds to ultimately win the heart of his beloved lady - be it a humble peasant girl, a spirited nobleman's daughter, or a dignified princess - and culminating in the Mousekin King bestowing land and titles upon the hero, allowing the new lord and lady to "live happily ever after". Such stories have inspired many young Mouseling boys to take up knighthood in service to the Kingdom.
 
 A more recent development is the Iron Flower subgenre, where the lady in question is a Floral Guardian (Guardener) with the wit and swordswomanship to match the knight's own, although to reinforce feudal Mousekin social norms, such stories always end with the Guardener retiring from her vows to marry the knight.
+****
+#### 6 Sep 2025
+While Guardeners are primarily trained to fight with their signature shortswords, in practice they have been known to use a variety of other melee and ranged weapons, although they dislike muskets and other firearms due to the "unladylike" soot and odor from burning gunpowder.
+
+Meanwhile, Mousekin Knights primarily fight with longswords, greatswords, maces and hammers; ranged weapons are abhorred as being dishonorable.
