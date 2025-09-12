@@ -500,3 +500,5 @@ A more recent development is the Iron Flower subgenre, where the lady in questio
 While Guardeners are primarily trained to fight with their signature shortswords, in practice they have been known to use a variety of other melee and ranged weapons, although they dislike muskets and other firearms due to the "unladylike" soot and odor from burning gunpowder.
 
 Meanwhile, Mousekin Knights primarily fight with longswords, greatswords, maces and hammers; ranged weapons are abhorred as being dishonorable.
+#### 13 Sep 2025
+Although literate Mousekins of both genders may write and publish books on any subject, romance novels are typically authored by idle noblewomen, which due to their relatively sheltered upbringing, often contain the authors' idealized views on interclass romances.
