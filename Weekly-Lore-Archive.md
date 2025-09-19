@@ -503,3 +503,8 @@ Meanwhile, Mousekin Knights primarily fight with longswords, greatswords, maces 
 ****
 #### 13 Sep 2025
 Although literate Mousekins of both genders may write and publish books on any subject, romance novels are typically authored by idle noblewomen, which due to their relatively sheltered upbringing, often contain the authors' idealized views on interclass romances.
+****
+#### 20 Sep 2025
+Many commoner and middle-class Mousekins hold the erroneous belief that excessive reading "ruins one's eyes" (i.e. causes nearsightedness or myopia).
+
+Xenoanthropologists from the United Colonial Federation theorize that the proliferation of this myth is rooted in a fundamental undercurrent of anti-intellectualism or jealousy towards the elevated social status of scholars in medieval agrarian Mousekin societies.
