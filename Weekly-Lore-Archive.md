@@ -508,3 +508,17 @@ Although literate Mousekins of both genders may write and publish books on any s
 Many commoner and middle-class Mousekins hold the erroneous belief that excessive reading "ruins one's eyes" (i.e. causes nearsightedness or myopia).
 
 Xenoanthropologists from the United Colonial Federation theorize that the proliferation of this myth is rooted in a fundamental undercurrent of anti-intellectualism or jealousy towards the elevated social status of scholars in medieval agrarian Mousekin societies.
+****
+#### 27 Sep 2025
+The largest cities in the Mousekin Kingdom host universities, such as the Royal University of Arcadia in the eponymous capital.
+
+These evolved from cathedral schools originally exclusive to the clergy and focused solely on theology, into secular scholastic guilds where like-minded intellectuals would gather to discuss and refine their expertise in their specific academic field, and eventually larger institutions offering degrees in the arts of mathematics, philosophy and advanced alchemy, as well as medicine and law. 
+
+Degrees conferred by these universities are coveted by aspiring scholars, as they greatly improve the recipient's academic and social prestige, and in some cases are required for a Mousekin to hold office in administrative roles in the Kingdom's government.
+
+Due to the significant costs for tuition, food, and board, as well as other socioeconomic factors, university students in medieval Mousekin societies are typically:
+- Members of the Mousekin Royal Family not in the immediate line of succession, in preparation for their role as government officials and ambassadors
+- Non-firstborn sons of nobles, who receive a stipend to "stay out of trouble" (heirs are usually afforded private tutors, solely to help prepare them to inherit their parents' titles and holdings)
+- Gifted commoner or middle-class mice who are fortunate enough to receive a Royal scholarship, or be under the patronage of nobles (who, in turn, are motivated by cultivating future employees, or to improve their own personal social standing and prestige in aristocratic circles)
+
+While women are not prohibited from enrolling in these universities, in practice only very few (3~5) in every generation attend; these are almost always headstrong noble daughters unsuitable for marriage, duty as a Floral Guardian, or nunneries.
