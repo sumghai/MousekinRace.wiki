@@ -522,3 +522,13 @@ Due to the significant costs for tuition, food, and board, as well as other soci
 - Gifted commoner or middle-class mice who are fortunate enough to receive a Royal scholarship, or be under the patronage of nobles (who, in turn, are motivated by cultivating future employees, or to improve their own personal social standing and prestige in aristocratic circles)
 
 While women are not prohibited from enrolling in these universities, in practice only very few (3~5) in every generation attend; these are almost always headstrong noble daughters unsuitable for marriage, duty as a Floral Guardian, or nunneries.
+****
+#### 4 Oct 2025
+Due to the Kingdom's repressive policies and social mores, many Mousekin novelists self-censor by following an unofficial set of morality guidelines when writing their stories:
+- Good deeds are always eventually rewarded, while bad deeds are always eventually punished
+- Guardeners and female knights who find love by the end of the narrative always give up their martial duties to become housewives or noblemen's wives
+- Key authority figures in the Kingdom (The Mousekin King, The Lord Protector, the Mousekin Pope, and the Mother Superior of the Order of Floral Guardians) are always good, just, and infallible; it is only their subordinate nobles, royals, knights, clergy or other officials that may be villains and antagonists
+- No crude profanity or blasphemy beyond "By Valerian's Whiskers!", "For the love of Valerian!" etc.
+- Social mores can be commented on, but never directly criticized
+
+Mousekin authors from Independent Towns, meanwhile, are not bound by these restrictions, giving them more freedom of expression in their works. Many Indy Town councilors enjoy reading well-reasoned critiques of their own policies, and some authors even prove to be effective councilors themselves once elected.
