@@ -532,3 +532,8 @@ Due to the Kingdom's repressive policies and social mores, many Mousekin novelis
 - Social mores can be commented on, but never directly criticized
 
 Mousekin authors from Independent Towns, meanwhile, are not bound by these restrictions, giving them more freedom of expression in their works. Many Indy Town councilors enjoy reading well-reasoned critiques of their own policies, and some authors even prove to be effective councilors themselves once elected.
+****
+#### 11 Oct 2025
+Mousekins have a physiological tendency to make squeaking noises when walking, talking or even breathing, allowing humans and other sapient species to quickly distinguish them from human children.
+
+Mice serving in the multi-species United Colonial Federation Marine Corps' 13th Marine Special Operations Regiment "Mousekin Rangers" undertake special training to suppress this squeaking.
