@@ -34,4 +34,6 @@ The Mousekin Race mod comes with built-in compatibility for various official DLC
 |[**VGP Xtra Trees and Flowers**](https://steamcommunity.com/sharedfiles/filedetails/?id=2007064094)|• Mousekin beehives will recognize flowers from this mod for honey and beeswax production<br>• Flowers: desired precept will count flowers from this mod towards garden requirements|
 
 # Incompatible mods
-* None known
+|Mod|Details|
+|---|---|
+|[**Progression: Agriculture**](https://steamcommunity.com/sharedfiles/filedetails/?id=3418017359)|• Breaks Mousekin Faction Allegiance "Request Trader" UI<br>&nbsp;&nbsp;&nbsp;&nbsp;• Mod contains Harmony patch that force-injects Agricultural traders into all factions)|
