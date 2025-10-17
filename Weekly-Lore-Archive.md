@@ -537,3 +537,10 @@ Mousekin authors from Independent Towns, meanwhile, are not bound by these restr
 Mousekins have a physiological tendency to make squeaking noises when walking, talking or even breathing, allowing humans and other sapient species to quickly distinguish them from human children.
 
 Mice serving in the multi-species United Colonial Federation Marine Corps' 13th Marine Special Operations Regiment "Mousekin Rangers" undertake special training to suppress this squeaking.
+****
+#### 18 Oct 2025
+While the Book of Valerian does not explicitly condemn abortions or other forms of birth control, official Mousekin Church doctrine interprets the commandment "Go forth and blossom like flowers across the land" (Larch 2:11) as an endorsement for commoner mice to have as many offspring as possible. Thus, abortion is considered socially unacceptable in feudal Mousekin societies, despite the hardships an unwanted pregnancy may bring to a Mousekin woman.
+
+Meanwhile, Independent Towns are less repressive in their attitudes towards abortions, but for manpower and demographic reasons still strongly encourage larger families.
+
+Medieval Mousekin migrants to mixed-species settlements where family planning is the norm often experience a culture clash with their more traditional beliefs, and have a cultural reluctance to access such services.
