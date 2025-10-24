@@ -546,8 +546,6 @@ Meanwhile, Independent Towns are less repressive in their attitudes towards abor
 Medieval Mousekin migrants to mixed-species settlements where family planning is the norm often experience a culture clash with their more traditional beliefs, and have a cultural reluctance to access such services.
 ****
 #### 25 Oct 2025
-**[Mousekin Lore of the Week]**
-
 While the Order of Floral Guardians have dedicated themselves to discovering, cataloguing and preserving specimens of every flower throughout the lands, all Guardeners are under standing orders to eradicate any Gloomblossoms - a four-petaled, dark violet flower described as so poisonous that even a mere brush against the skin or fur would cause the victim to convulse violently enough to "liquefy one's internal organs" . Entire flower beds could be torched to just destroy even a single petal or stem.
 
 ~~In reality, the Mother Superior and a few select Elite Guardeners in every generation are secretly aware that Gloomblossoms are completely safe to handle, and works as a perfect contraceptive and abortion drug, but for sociopolitical and cultural reasons, they are obliged to enforce this edict.~~
