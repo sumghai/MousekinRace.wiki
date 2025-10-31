@@ -549,3 +549,8 @@ Medieval Mousekin migrants to mixed-species settlements where family planning is
 While the Order of Floral Guardians have dedicated themselves to discovering, cataloguing and preserving specimens of every flower throughout the lands, all Guardeners are under standing orders to eradicate any Gloomblossoms - a four-petaled, dark violet flower described as so poisonous that even a mere brush against the skin or fur would cause the victim to convulse violently enough to "liquefy one's internal organs" . Entire flower beds could be torched to just destroy even a single petal or stem.
 
 ~~In reality, the Mother Superior and a few select Elite Guardeners in every generation are secretly aware that Gloomblossoms are completely safe to handle, and works as a perfect contraceptive and abortion drug, but for sociopolitical and cultural reasons, they are obliged to enforce this edict.~~
+****
+#### 1 Nov 2025
+Ear rot among Mousekins is a serious type of fungi infection, primarily caused by mice not washing their ears regularly and properly. If left untreated, consequences range from a mottled appearance and impaired hearing, through to complete ear loss from necrosis.
+
+While medicinal salves and poultices can be used to alleviate the condition, the most effective treatment known to medieval mice is the Elixir of Harmony, which contains a weak and primitive sulfa drug compound.
