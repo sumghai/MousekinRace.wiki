@@ -36,4 +36,4 @@ The Mousekin Race mod comes with built-in compatibility for various official DLC
 # Incompatible mods
 |Mod|Details|
 |---|---|
-|[**Progression: Agriculture**](https://steamcommunity.com/sharedfiles/filedetails/?id=3418017359)|• Breaks Mousekin Faction Allegiance "Request Trader" UI<br>&nbsp;&nbsp;&nbsp;&nbsp;• Mod contains Harmony patch that force-injects Agricultural traders into all factions|
+|[**Progression: Agriculture**](https://steamcommunity.com/sharedfiles/filedetails/?id=3418017359)|• Breaks Mousekin Faction Allegiance "Request Trader" UI<br>&nbsp;&nbsp;&nbsp;&nbsp;• Mod contains Harmony patch that force-injects Agricultural traders into all factions<br>&nbsp;&nbsp;&nbsp;&nbsp;• Mod author provided with fixes, but has chosen not to implement them|
