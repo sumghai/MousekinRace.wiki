@@ -554,3 +554,8 @@ While the Order of Floral Guardians have dedicated themselves to discovering, ca
 Ear rot among Mousekins is a serious type of fungi infection, primarily caused by mice not washing their ears regularly and properly. If left untreated, consequences range from a mottled appearance and impaired hearing, through to complete ear loss from necrosis.
 
 While medicinal salves and poultices can be used to alleviate the condition, the most effective treatment known to medieval mice is the Elixir of Harmony, which contains a weak and primitive sulfa drug compound.
+****
+#### 8 Nov 2025
+All noble titles and peerages in the Mousekin Kingdom are hereditary, but can only be inherited by direct male descendants of the current holder. 
+
+If a peerage becomes extinct due to a lack of heirs, or becomes permanently suspended due to the holder committing heinous crimes (e.g. high treason), the Mousekin King may, at his pleasure, create new titles and peerages to be awarded to Mousekin subjects who have accomplished great deeds for the Kingdom.
