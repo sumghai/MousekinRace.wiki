@@ -564,3 +564,8 @@ If a peerage becomes extinct due to a lack of heirs, or becomes permanently susp
 The Mousekin verb _boont_ conveys the act of twitching one's cheeks and snout, and has onomatopoeic origins from the sound made by a (young) Mousekin doing so.
 
 As such, _boontable_ is used to describe a specific type of rodent facial structure with a shortened snout and slightly inflated cheeks - Mousekin and Giant Cavy faces are thus considered boontable, whereas Pudgemouse faces are not.
+****
+#### 22 Nov 2025
+The fertilizing properties of saltpeter was first discovered by a now-unknown Mousekin farmer many generations ago, who observed that vegetables in his burgage plot closest to a pile of manure and wood ashes dumped by a neighbouring giant cavy breeder grew much better than others.
+
+Since then, peasants and farmers in the Mousekin Kingdom have actively produced saltpeter to improve crop yields, although in recent years much of the production has been diverted by the Kingdom for gunpowder production.
