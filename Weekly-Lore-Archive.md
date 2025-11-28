@@ -569,3 +569,8 @@ As such, _boontable_ is used to describe a specific type of rodent facial struct
 The fertilizing properties of saltpeter was first discovered by a now-unknown Mousekin farmer many generations ago, who observed that vegetables in his burgage plot closest to a pile of manure and wood ashes dumped by a neighbouring giant cavy breeder grew much better than others.
 
 Since then, peasants and farmers in the Mousekin Kingdom have actively produced saltpeter to improve crop yields, although in recent years much of the production has been diverted by the Kingdom for gunpowder production.
+****
+#### 29 Nov 2025
+Marshmallows in the Mousekin Kingdom are traditionally made from the root pulp of the eponymous marsh mellow plant (*Althaea officinalis*), and were originally made by Mousekin Kingdom Guardeners in their capacity as apothecaries to make some medicines more palatable for young Mouselings. 
+
+After Apprentice Guardeners were observed snacking on leftover marshmallow scraps, the Order of Floral Guardians modified the recipe into a type of confection, which are then sold during Market Days and other festivals to supplement the Order's income.
