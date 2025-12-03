@@ -23,6 +23,7 @@ The Mousekin Race mod comes with built-in compatibility for various official DLC
 |**NewRatkinPlus**|• Ratkins are regarded as a non-Mousekin rodentkind race by Mousekins, for lore reasons<br>• Ratkin and Mousekin factions have lower than normal mutual starting goodwill, due to a "Mousekin vs. Non-Mousekin rodentkind" modifier<br>&nbsp;&nbsp;&nbsp;&nbsp;• Ratkin factions have very negative mutual starting goodwill towards the Mousekin Kingdom NPC faction<br>&nbsp;&nbsp;&nbsp;&nbsp;• Ratkin factions have neutral mutual starting goodwill towards the Independent Mousekins NPC faction<br>• Faction Allegiance system:<br>&nbsp;&nbsp;&nbsp;&nbsp;• Aligning with the Mousekin Kingdom faction will make the Ratkin Kingdom permanently hostile to the player<br>&nbsp;&nbsp;&nbsp;&nbsp;• Aligning with the Indy Town faction will allow players to recruit Ratkin Refugees to join their colony<br>• Mousekins have unique butcher and eating thoughts for Ratkin corpses and meat<br>• Mousekins cannot build Ratkin buildings<br>• Ratkins get mood debuff from seeing Mousekin Pudgemice pets|
 |[**Otter Pirates**](https://github.com/ottersholdhands/Otter-Pirates)|• Otter and Mousekin factions have higher than normal mutual starting goodwill|
 |[**OverflowingFlowers**](https://steamcommunity.com/workshop/filedetails/?id=3005103112)|• Mousekin beehives will recognize flowers from this mod for honey and beeswax production<br>• Flowers: desired precept will count flowers from this mod towards garden requirements|
+[**Progression: Agriculture**](https://steamcommunity.com/sharedfiles/filedetails/?id=3418017359)|• Mousekin scenario starting inventories will now include seeds<br>• Mousekin bulk goods caravan traders will sell seeds<br>• Mousekin factions will never send agricultural traders from this mod|
 |[**ReGrowth 2**](https://steamcommunity.com/sharedfiles/filedetails/?id=2260097569)|• RG2 pine trees can be used to construct the Great Pine ideo ritual building|
 |[**Save Our Ship 2**](https://steamcommunity.com/workshop/filedetails/?id=1909914131)|• Mousekin ears are hidden under SOS2 EVA spacesuit helmets|
 |[**Simple Recycling**](https://steamcommunity.com/sharedfiles/filedetails/?id=3239309389)|• Apparel can be recycled at the Mousekin Seamstress Workbench|
@@ -37,6 +38,4 @@ The Mousekin Race mod comes with built-in compatibility for various official DLC
 |[**VGP Xtra Trees and Flowers**](https://steamcommunity.com/sharedfiles/filedetails/?id=2007064094)|• Mousekin beehives will recognize flowers from this mod for honey and beeswax production<br>• Flowers: desired precept will count flowers from this mod towards garden requirements|
 
 # Incompatible mods
-|Mod|Details|
-|---|---|
-|[**Progression: Agriculture**](https://steamcommunity.com/sharedfiles/filedetails/?id=3418017359)|• Breaks Mousekin Faction Allegiance "Request Trader" UI<br>&nbsp;&nbsp;&nbsp;&nbsp;• Mod contains Harmony patch that force-injects Agricultural traders into all factions<br>&nbsp;&nbsp;&nbsp;&nbsp;• Mod author provided with fixes, but has chosen not to implement them|
+None known at this time.
