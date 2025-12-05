@@ -574,3 +574,6 @@ Since then, peasants and farmers in the Mousekin Kingdom have actively produced 
 Marshmallows in the Mousekin Kingdom are traditionally made from the root pulp of the eponymous marsh mallow plant (*Althaea officinalis*), and were originally made by Mousekin Kingdom Guardeners in their capacity as apothecaries to make some medicines more palatable for young Mouselings. 
 
 After Apprentice Guardeners were observed snacking on leftover marshmallow scraps, the Order of Floral Guardians modified the recipe into a type of confection, which are then sold during Market Days and other festivals to supplement the Order's income.
+****
+#### 6 Dec 2025
+Mousekin clergy are permitted to drink alcohol outside of their official capacity or "working hours", although nuns regard drunkenness as particularly "unladylike" and therefore generally refrain from drinking or visiting taverns.
