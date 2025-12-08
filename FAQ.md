@@ -48,11 +48,12 @@ For all other scenarios, you can customize your starting ideology as usual.
 ***
 
 #### Q: Why does this mod disable various early workbenches and production buildings from the base game?
-A: If you are running the official Mousekin Settlers or Mousekin Refugee scenarios included in the mod, the mice originated from the Mousekin Kingdom, and are initially limited by their medieval tech level / style. This also cuts down on Architect Menu clutter.
+A: ~~If you are running the official Mousekin Settlers or Mousekin Refugee scenarios included in the mod, the mice originated from the Mousekin Kingdom, and are initially limited by their medieval tech level / style. This also cuts down on Architect Menu clutter.
 
 Should you choose to progress your mice to industrial/spacer tech, you will gain access to electric versions of the regular base game workbenches and production buildings.
 
-Players who choose to run mixed-species colonies will retain access to both Mousekin and base game pre-industrial workbenches.
+Players who choose to run mixed-species colonies will retain access to both Mousekin and base game pre-industrial workbenches.~~
+As of the v1.4 update (22 Nov 2025), all Mousekin scenarios can now build all base game pre-industrial workbenches and production buildings without any restrictions.
 
 ***
 
