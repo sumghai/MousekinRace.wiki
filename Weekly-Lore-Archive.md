@@ -577,3 +577,8 @@ After Apprentice Guardeners were observed snacking on leftover marshmallow scrap
 ****
 #### 6 Dec 2025
 Mousekin clergy are permitted to drink alcohol outside of their official capacity or "working hours", although nuns regard drunkenness as particularly "unladylike" and therefore generally refrain from drinking or visiting taverns.
+****
+#### 13 Dec 2025
+A Mousekin Knight (and any accompanying Squires) traveling between the settlements on law enforcement or other duties under the Kingdom's authority can expect significant discounts on food, drink, lodging, blacksmithing and other services, without needing to haggle.
+
+Unfortunately, the same courtesy is not extended to any Squire who finds him/herself traveling alone in the absence of their master.
