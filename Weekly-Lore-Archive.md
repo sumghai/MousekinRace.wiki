@@ -589,3 +589,6 @@ Ice skating is a popular Mousekin pastime during winter months, which takes plac
 Most Mousekin commoners wear skates carved from animal bones, which generally lack the edge found on contemporary human ice skates with metal blades. As such, mice also rely on pairs of sharpened wooden sticks to push themselves along the frozen surface, in a manner similar to human skiing.
 
 Villages near wide, shallow rivers that have frozen over may hold annual ice skating races, with skaters generally competing for bragging rights rather than tangible awards.
+****
+#### 27 Dec 2025
+Just as humans may build snowmen in winter, Mousekins build snowmice, with coal or charcoal for eyes, roasted chestnuts for noses, and round ice sheets lifted from frozen puddles covered in compacted snow for ears.
