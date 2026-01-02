@@ -592,3 +592,10 @@ Villages near wide, shallow rivers that have frozen over may hold annual ice ska
 ****
 #### 27 Dec 2025
 Just as humans may build snowmen in winter, Mousekins build snowmice, with coal or charcoal for eyes, roasted chestnuts for noses, and round ice sheets lifted from frozen puddles covered in compacted snow for ears.
+****
+#### 03 Jan 2026
+Mousekins in medieval societies generally believe the world they inhabit is a single, flat infinite meadow dotted by mountains, hills, and valleys, with distant unreachable lands beyond large bodies of water. And throughout the history of the Mousekin Kingdom, there have been no attempts to measure or characterize the curvature of whatever planet they live on.
+
+As such, mice that become part of multispecies and multiplanetary civilizations such as the United Colonial Federation often experience a major crisis of belief when confronted with the knowledge of planets, star systems and other celestial bodies.
+
+(Entry prompted by Fallschrmjager from Discord)
