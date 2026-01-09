@@ -599,3 +599,8 @@ Mousekins in medieval societies generally believe the world they inhabit is a si
 As such, mice that become part of multispecies and multiplanetary civilizations such as the United Colonial Federation often experience a major crisis of belief when confronted with the knowledge of planets, star systems and other celestial bodies.
 
 (Entry prompted by Fallschrmjager from Discord)
+****
+#### 10 Jan 2026
+In exceptionally rare circumstances, soldiers of the Mousekin Kingdom who accomplish monumental deeds or demonstrate great valor may be elevated to knighthood.
+
+However, due to their predominantly commoner backgrounds and lacking the same intensive training in chivalry as Squires undergo from a young age, soldiers-turned-knights almost never develop the quality of character required to be promoted to Knight Commanders or the role of Lord Protector.
