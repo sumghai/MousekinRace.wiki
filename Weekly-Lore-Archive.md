@@ -604,3 +604,8 @@ As such, mice that become part of multispecies and multiplanetary civilizations 
 In exceptionally rare circumstances, soldiers of the Mousekin Kingdom who accomplish monumental deeds or demonstrate great valor may be elevated to knighthood.
 
 However, due to their predominantly commoner backgrounds and lacking the same intensive training in chivalry as Squires undergo from a young age, soldiers-turned-knights almost never develop the quality of character required to be promoted to Knight Commanders or the role of Lord Protector.
+****
+#### 17 Jan 2026
+Cardinals in the Mousekin Church wear red cassocks, the color symbolising their higher devotion to the teachings of Valerian the Wise compared with the black-cassocked priests.
+
+However, as Cardinals in general are seldom seen in public, red-cassocked clergy are instead more typically associated with the Church's Inquisition (as they are usually also Cardinals or their aides).
