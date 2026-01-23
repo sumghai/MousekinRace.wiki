@@ -609,3 +609,8 @@ However, due to their predominantly commoner backgrounds and lacking the same in
 Cardinals in the Mousekin Church wear red cassocks, the color symbolising their higher devotion to the teachings of Valerian the Wise compared with the black-cassocked priests.
 
 However, as Cardinals in general are seldom seen in public, red-cassocked clergy are instead more typically associated with the Church's Inquisition (as they are usually also Cardinals or their aides).
+****
+#### 24 Jan 2026
+Once a Mousekin squire completes their training, they typically pledge their oaths and vows of knighthood in the presence of their master, before being dubbed by the Knight Commander presiding over the ceremony.
+
+Knight Commanders, in turn, reaffirm their oaths and vows in the presence of the Mousekin King, before being dubbed by the Lord Protector.
