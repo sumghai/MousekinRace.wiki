@@ -614,3 +614,8 @@ However, as Cardinals in general are seldom seen in public, red-cassocked clergy
 Once a Mousekin squire completes their training, they typically pledge their oaths and vows of knighthood in the presence of their master, before being dubbed by the Knight Commander presiding over the ceremony.
 
 Knight Commanders, in turn, reaffirm their oaths and vows in the presence of the Mousekin King, before being dubbed by the Lord Protector.
+****
+#### 31 Jan 2026
+Rodemani nomads regard the color purple as a symbol of wandering, wisdom, and quiet dignity. According to oral tradition, the first caravans of ages past traveled beneath twilight skies that bled violet over the meadows and forests, and the wagon masters of the time took this as a sign that those who journey without tether between settlements would always be guided by the light between day and night.
+
+Since then, Rodemani traders and travelers have dyed their banners, wagon coverings, and scarves in shades of purple. To wear another color in place of purple is seen as a subtle disregard for the Way, an omission that could invite misfortune on the road. It is said that even the moon, to their eyes, favors those who embrace the hue of the twilight path.
