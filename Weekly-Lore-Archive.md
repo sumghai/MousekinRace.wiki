@@ -619,3 +619,8 @@ Knight Commanders, in turn, reaffirm their oaths and vows in the presence of the
 Rodemani nomads regard the color purple as a symbol of wandering, wisdom, and quiet dignity. According to oral tradition, the first caravans of ages past traveled beneath twilight skies that bled violet over the meadows and forests, and the wagon masters of the time took this as a sign that those who journey without tether between settlements would always be guided by the light between day and night.
 
 Since then, Rodemani traders and travelers have dyed their banners, wagon coverings, and scarves in shades of purple. To wear another color in place of purple is seen as a subtle disregard for the Way, an omission that could invite misfortune on the road. It is said that even the moon, to their eyes, favors those who embrace the hue of the twilight path.
+****
+#### 7 Feb 2026
+Middle and upper class Mousekins in the medieval Mousekin Kingdom often send letters with red wax seals, stamped with a family or institutional crest.
+
+While cheaper wax melted from beeswax candles can be used, the resulting seals tend to be more brittle, and crumble rather than snap cleanly when the seal is broken. It is often said that resorting to a beeswax seal when there is no proper sealing wax is far more insulting than leaving the letter unsealed at all.
