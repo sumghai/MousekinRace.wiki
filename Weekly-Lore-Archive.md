@@ -624,3 +624,8 @@ Since then, Rodemani traders and travelers have dyed their banners, wagon coveri
 Middle and upper class Mousekins in the medieval Mousekin Kingdom often send letters with red wax seals, stamped with a family or institutional crest.
 
 While cheaper wax melted from beeswax candles can be used, the resulting seals tend to be more brittle, and crumble rather than snap cleanly when the seal is broken. It is often said that resorting to a beeswax seal when there is no proper sealing wax is far more insulting than leaving the letter unsealed at all.
+****
+#### 14 Feb 2026
+One of the lesser-known exports of the Mousekin Kingdom to outlying human settlements on RimWorld is perfumes distilled from various flowers, crafted through methods as old as their straw-thatched villages. Though produced with simple copper stills and patient, traditional techniques, Mousekin floral perfumes are surprisingly complex - layered with bright meadow notes, soft resinous undertones, and delicate nocturnal blooms that unfurl gradually with warmth.
+
+Among the Mousekin themselves, such fragrances are most often worn by the middle and upper classes, dabbed lightly upon cheeks and the wide backs of their ears, where body heat gently diffuses the scent into the air. Vials are sold either to curious human visitors by local merchants, or carried afar by Rodemani nomad caravans that travel between Mousekin and human lands. While some humans dismiss the mice for their squeaky voices and childlike mannerisms, even the most cynical frontier settler grudgingly admits that few artisans - human or otherwise - can make the Rim smell quite so pleasant
