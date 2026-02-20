@@ -629,3 +629,10 @@ While cheaper wax melted from beeswax candles can be used, the resulting seals t
 One of the lesser-known exports of the Mousekin Kingdom to outlying human settlements on RimWorld is perfumes distilled from various flowers, crafted through methods as old as their straw-thatched villages. Though produced with simple copper stills and patient, traditional techniques, Mousekin floral perfumes are surprisingly complex - layered with bright meadow notes, soft resinous undertones, and delicate nocturnal blooms that unfurl gradually with warmth.
 
 Among the Mousekin themselves, such fragrances are most often worn by the middle and upper classes, dabbed lightly upon cheeks and the wide backs of their ears, where body heat gently diffuses the scent into the air. Vials are sold either to curious human visitors by local merchants, or carried afar by Rodemani nomad caravans that travel between Mousekin and human lands. While some humans dismiss the mice for their squeaky voices and childlike mannerisms, even the most cynical frontier settler grudgingly admits that few artisans - human or otherwise - can make the Rim smell quite so pleasant
+****
+#### 21 Feb 2026
+Once an apprentice Guardener completes their training to their supervising Lodge Mother's satisfaction, they are required to make the journey to the Grand Floral Lodge in the capital city of Arcadia to be officially ordained by the Mother Superior of the Order of Floral Guardians herself.
+
+Traditionally, the Lodge Mother herself always accompanies her newly-trained apprentice to the ceremony, held once a year in mid-spring, when flowers throughout the Mousekin Kingdom are in full bloom. It is typical to see dozens or even hundreds of Guardeners being ordained collectively at a time, in which the former apprentices re-affirm their vows to the Order, before ceremonially having their wooden training swords burned in a pyre and replaced with actual Guardener shortswords.
+
+After the ceremony, the newly-ordained Guardeners would feast and stay in the Grand Floral Lodge for a few days, before either returning to their home lodges, or choose to be reassigned to a new lodge.
