@@ -636,3 +636,6 @@ Once an apprentice Guardener completes their training to their supervising Lodge
 Traditionally, the Lodge Mother herself always accompanies her newly-trained apprentice to the ceremony, held once a year in mid-spring, when flowers throughout the Mousekin Kingdom are in full bloom. It is typical to see dozens or even hundreds of Guardeners being ordained collectively at a time, in which the former apprentices re-affirm their vows to the Order, before ceremonially having their wooden training swords burned in a pyre and replaced with actual Guardener shortswords.
 
 After the ceremony, the newly-ordained Guardeners would feast and stay in the Grand Floral Lodge for a few days, before either returning to their home lodges, or choose to be reassigned to a new lodge.
+****
+#### 28 Feb 2026
+Unlike the distinction made between Mousekin squires (apprentice knights) who travel with their Knight masters and those who travel alone, the veneration of flowers in Mousekin Kingdom culture ensures that Mousekin Apprentice Guardeners traveling alone can expect the same significant discounts on food, drink, lodging, blacksmithing, and other services as their formally ordained elder sistren—without needing to haggle.
