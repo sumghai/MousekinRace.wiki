@@ -639,3 +639,6 @@ After the ceremony, the newly-ordained Guardeners would feast and stay in the Gr
 ****
 #### 28 Feb 2026
 Unlike the distinction made between Mousekin squires (apprentice knights) who travel with their Knight masters and those who travel alone, the veneration of flowers in Mousekin Kingdom culture ensures that Mousekin Apprentice Guardeners traveling alone can expect the same significant discounts on food, drink, lodging, blacksmithing, and other services as their formally ordained elder sistren—without needing to haggle.
+****
+#### 7 Mar 2026
+Contrary to popular belief, Mousekins do cultivate a wider variety of nut crops beyond just Chonko and Nyam nuts, such as peanuts, walnuts, almonds, and cashews more familiar to humans. However, the lack of Muroidine in these nuts means they are not elevated to the same cultural and culinary status as Chonko and Nyam.
