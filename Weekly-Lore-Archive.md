@@ -642,3 +642,6 @@ Unlike the distinction made between Mousekin squires (apprentice knights) who tr
 ****
 #### 7 Mar 2026
 Contrary to popular belief, Mousekins do cultivate a wider variety of nut crops beyond just Chonko and Nyam nuts, such as peanuts, walnuts, almonds, and cashews more familiar to humans. However, the lack of Muroidine in these nuts means they are not elevated to the same cultural and culinary status as Chonko and Nyam.
+****
+#### 14 Mar 2026
+Despite being proportionally larger relative to the Mousekin body than a human buckler, the Mousekin Guardener’s Shield is lightweight yet durable enough for Guardeners to actively parry, rather than merely block, melee attacks.
