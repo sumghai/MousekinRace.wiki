@@ -645,3 +645,10 @@ Contrary to popular belief, Mousekins do cultivate a wider variety of nut crops 
 ****
 #### 14 Mar 2026
 Despite being proportionally larger relative to the Mousekin body than a human buckler, the Mousekin Guardener’s Shield is lightweight yet durable enough for Guardeners to actively parry, rather than merely block, melee attacks.
+****
+#### 21 Mar 2026
+Medieval Mousekin societies assume right-pawedness in all things - tools, weapons, construction, and combat techniques - so completely that the idea of left-pawedness does not meaningfully exist to them.
+
+Mouselings born favoring their left paw instead grow up believing they have a “weak leading paw.” Unlike some human societies, which have historically punished left-handedness, Mousekin culture treats this as something to be firmly but gently corrected through practice until they match the right-pawed norm, at which point the perception of a weak leading paw fades.
+
+The revelation that there are Mousekins who live in multi-species factions where right- and left-pawedness is considered normal often comes as a complete shock to their sensibilities.
