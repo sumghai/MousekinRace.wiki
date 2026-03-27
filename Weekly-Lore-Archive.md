@@ -652,3 +652,8 @@ Medieval Mousekin societies assume right-pawedness in all things - tools, weapon
 Mouselings born favoring their left paw instead grow up believing they have a “weak leading paw.” Unlike some human societies, which have historically punished left-handedness, Mousekin culture treats this as something to be firmly but gently corrected through practice until they match the right-pawed norm, at which point the perception of a weak leading paw fades.
 
 The revelation that there are Mousekins who live in multi-species factions where right- and left-pawedness is considered normal often comes as a complete shock to their sensibilities.
+****
+#### 28 Mar 2026
+Like most non-sapient rodents, Mousekins have hypsodont front incisors that grow constantly throughout their lives, which are normally ground down when they eat chonko, nyam, and other nuts.
+
+Chronically bedridden Mousekins who subsist primarily on barley porridge, or lazy noble mice who indulge in soft foods, often suffer from overgrown teeth. Thus, Mousekin doctors typically carry pumice stones as part of their standard kit when making house calls.
