@@ -657,3 +657,8 @@ The revelation that there are Mousekins who live in multi-species factions where
 Like most non-sapient rodents, Mousekins have hypsodont front incisors that grow constantly throughout their lives, which are normally ground down when they eat chonko, nyam, and other nuts.
 
 Chronically bedridden Mousekins who subsist primarily on barley porridge, or lazy noble mice who indulge in soft foods, often suffer from overgrown teeth. Thus, Mousekin doctors typically carry pumice stones as part of their standard kit when making house calls.
+****
+#### 4 Apr 2026
+In the Book of Valerian, the eponymous deity Valerian the Wise was stated as being born "at the height of Flower Season" (mid-Spring) in ages past.
+
+Pious and other religious Mousekins of nearly all social classes annually commemorate the occasion by baking and sharing spiced buns (described in scripture as Valerian's favorite food) with their community, with the caveat that the first freshly-made batch of buns must be handed out to the poor and destitute.
