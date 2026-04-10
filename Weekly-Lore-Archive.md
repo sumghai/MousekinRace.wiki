@@ -662,3 +662,8 @@ Chronically bedridden Mousekins who subsist primarily on barley porridge, or laz
 In the Book of Valerian, the eponymous deity Valerian the Wise was stated as being born "at the height of Flower Season" (mid-Spring) in ages past.
 
 Pious and other religious Mousekins of nearly all social classes annually commemorate the occasion by baking and sharing spiced buns (described in scripture as Valerian's favorite food) with their community, with the caveat that the first freshly-made batch of buns must be handed out to the poor and destitute.
+****
+#### 11 Apr 2026
+While generations of Mousekin Kings and honored members of the royal house are interred in elaborate sarcophagi within the Royal Cemetery on the Palace grounds in Arcadia, lesser members of the King’s expansive bloodline—products of innumerable affairs with concubines and other women—are consigned instead to the multilevel catacombs far beneath the Palace.
+
+The conditions within these levels vary greatly according to the importance of the minor royal laid to rest there, ranging from well-maintained columbariums faced with polished marble or granite, to crudely carved niches in bare bedrock, hastily plastered and simply inscribed.
