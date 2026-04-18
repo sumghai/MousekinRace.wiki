@@ -667,3 +667,6 @@ Pious and other religious Mousekins of nearly all social classes annually commem
 While generations of Mousekin Kings and honored members of the royal house are interred in elaborate sarcophagi within the Royal Cemetery on the Palace grounds in Arcadia, lesser members of the King’s expansive bloodline—products of innumerable affairs with concubines and other women—are consigned instead to the multilevel catacombs far beneath the Palace.
 
 The conditions within these levels vary greatly according to the importance of the minor royal laid to rest there, ranging from well-maintained columbariums faced with polished marble or granite, to crudely carved niches in bare bedrock, hastily plastered and simply inscribed.
+****
+#### 18 Apr 2026
+While proto-Mousekins have in antiquity included insects, beetles, catepillars, and spiders as supplemental sources of protein in their diets, contemporary medieval Mousekins consider it to be so utterly beneath them that the phrase "to be reduced to eating bugs" is a common Mousekin shorthand for abject poverty.
