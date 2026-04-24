@@ -670,3 +670,8 @@ The conditions within these levels vary greatly according to the importance of t
 ****
 #### 18 Apr 2026
 While proto-Mousekins have in antiquity included insects, beetles, catepillars, and spiders as supplemental sources of protein in their diets, contemporary medieval Mousekins consider it to be so utterly beneath them that the phrase "to be reduced to eating bugs" is a common Mousekin shorthand for abject poverty.
+****
+#### 25 Apr 2026
+Saffron is considered a particularly prized spice among upper-middle-class and noble Mousekin, with numerous culinary, medicinal, and fabric dyeing applications. Some villages have devoted themselves to the labor-intensive but highly lucrative cultivation, harvest, and processing of saffron crocus flowers.
+
+Such is the value of authentic saffron that mice caught trading in saffron adulterated with marigold petals, safflower, or even dyed Giant Cavy hair are sentenced to the same harsh punishment as heretics - being burnt at the stake.
