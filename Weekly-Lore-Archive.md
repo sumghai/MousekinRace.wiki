@@ -675,3 +675,10 @@ While proto-Mousekins have in antiquity included insects, beetles, catepillars, 
 Saffron is considered a particularly prized spice among upper-middle-class and noble Mousekin, with numerous culinary, medicinal, and fabric dyeing applications. Some villages have devoted themselves to the labor-intensive but highly lucrative cultivation, harvest, and processing of saffron crocus flowers.
 
 Such is the value of authentic saffron that mice caught trading in saffron adulterated with marigold petals, safflower, or even dyed Giant Cavy hair are sentenced to the same harsh punishment as heretics - being burnt at the stake.
+****
+#### 2 May 2026
+Mousekins are physically capable of running on all fours, but doing so is considered socially inappropriate outside of emergencies.
+
+From early childhood, individuals are taught to walk and run upright as a way of reinforcing their distinction from non-sapient rodents. This norm is strongly internalized, and most Mousekins will attempt to remain bipedal even under stress.
+
+Quadrupedal locomotion is typically only observed during immediate life-threatening situations, where it provides a clear speed advantage. Outside of such contexts, its use is associated with loss of composure, and may draw embarrassment or social disapproval.
