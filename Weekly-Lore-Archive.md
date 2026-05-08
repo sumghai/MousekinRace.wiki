@@ -682,3 +682,8 @@ Mousekins are physically capable of running on all fours, but doing so is consid
 From early childhood, individuals are taught to walk and run upright as a way of reinforcing their distinction from non-sapient rodents. This norm is strongly internalized, and most Mousekins will attempt to remain bipedal even under stress.
 
 Quadrupedal locomotion is typically only observed during immediate life-threatening situations, where it provides a clear speed advantage. Outside of such contexts, its use is associated with loss of composure, and may draw embarrassment or social disapproval.
+****
+#### 9 May 2026
+Mousekins living in isolated human settlements are often scapegoated during outbreaks of disease, regardless of the actual source of infection, and may be threatened, expelled or driven out by frightened locals.
+
+As a result, some Mousekin families living amongst humans have developed a habit of quietly packing their belongings and leaving town at the first rumors of a spreading illness, before panic and suspicion can turn violent.
