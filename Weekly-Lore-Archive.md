@@ -687,3 +687,12 @@ Quadrupedal locomotion is typically only observed during immediate life-threaten
 Mousekins living in isolated human settlements are often scapegoated during outbreaks of disease, regardless of the actual source of infection, and may be threatened, expelled or driven out by frightened locals.
 
 As a result, some Mousekin families living amongst humans have developed a habit of quietly packing their belongings and leaving town at the first rumors of a spreading illness, before panic and suspicion can turn violent.
+****
+#### 16 May 2026
+Among citizens of the Mousekin Kingdom, there are two broadly recognized styles of flower gardening.
+
+The traditionalist style, favored among the nobility, major Guardener chapters, and residents of long-established towns and cities, emphasizes symmetry and carefully curated arrangements of flower varieties, often separated by trimmed hedges and ornamented with statues or fountains.
+
+Meanwhile, the newer cottage style has become increasingly popular in smaller villages and rural hamlets, favoring dense and overflowing blooms with less deliberate arrangement, creating a softer and more natural appearance. Cottage gardens are sometimes criticized by traditionalists as appearing “unkempt” or difficult to maintain.
+
+Despite these differences in taste, disagreements between proponents of the two styles are generally mild. It is not uncommon for individual nobles to prefer cottage gardens, or for ambitious villages to adopt more formal traditionalist layouts in their shared public spaces.
