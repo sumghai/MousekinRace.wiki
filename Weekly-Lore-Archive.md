@@ -696,3 +696,14 @@ The traditionalist style, favored among the nobility, major Guardener chapters, 
 Meanwhile, the newer cottage style has become increasingly popular in smaller villages and rural hamlets, favoring dense and overflowing blooms with less deliberate arrangement, creating a softer and more natural appearance. Cottage gardens are sometimes criticized by traditionalists as appearing “unkempt” or difficult to maintain.
 
 Despite these differences in taste, disagreements between proponents of the two styles are generally mild. It is not uncommon for individual nobles to prefer cottage gardens, or for ambitious villages to adopt more formal traditionalist layouts in their shared public spaces.
+****
+#### 23 May 2026
+According to the Book of Valerian, Valerian the Wise’s thirteen disciples lived during an era before Mousekins widely adopted surnames, and were primarily remembered by their occupations or notable traits.
+
+Among them were Basil the Farmhand, Yew the Healer, Quill the Scribe, Lavender the Shepherdess, Clover the Goatkeeper, Bergamot the Tanner, Dahlia the Gatherer, Juniper the Washerwoman, Flax the Thresher, Snowdrop the Hearthkeeper, Zinnia the Spinner, Hickory the Woodcutter, and Rowan the Knight.
+
+Several disciples associated with manual trades are especially venerated amongst Mousekin laborers and peasants, who often regard them as examples of Valerian’s humility and closeness to common folk.
+
+Rowan, the final disciple and alleged founder of the Devotionist sect, was originally sent by an early Mousekin King to assassinate Valerian before later becoming his most loyal follower. Devotionists believe Rowan alone fully understood the true and more tolerant meanings behind Valerian’s teachings, while mainstream Mousekin believers generally regard his interpretations as controversial. Inquisitionist authorities in particular have historically persecuted Devotionist groups with the backing of the Mousekin Church.
+
+Chapters and verses within the Book of Valerian are traditionally cited using the disciple’s name followed by chapter and verse numbers (e.g. Hickory 12:9).
