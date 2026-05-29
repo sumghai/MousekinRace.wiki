@@ -707,3 +707,12 @@ Several disciples associated with manual trades are especially venerated amongst
 Rowan, the final disciple and alleged founder of the Devotionist sect, was originally sent by an early Mousekin King to assassinate Valerian before later becoming his most loyal follower. Devotionists believe Rowan alone fully understood the true and more tolerant meanings behind Valerian’s teachings, while mainstream Mousekin believers generally regard his interpretations as controversial. Inquisitionist authorities in particular have historically persecuted Devotionist groups with the backing of the Mousekin Church.
 
 Chapters and verses within the Book of Valerian are traditionally cited using the disciple’s name followed by chapter and verse numbers (e.g. Hickory 12:9).
+****
+#### 30 May 2026
+Despite occasional inventions and contact with more technologically advanced societies, most Mousekin Kingdoms remain largely pre-industrial in character.
+
+The primary obstacle is not a lack of innovation, but the influence of the Mousekin Church. New technologies, scientific theories, or unfamiliar ideas that cannot be readily reconciled with accepted doctrine are often denounced as heretical, with the Inquisition responsible for investigating and suppressing their spread. As a result, many Mousekin inventors, scholars and craftsmen either abandon their work, conceal it from public view, or flee to Independent Towns.
+
+Independent Mousekin Towns are generally more willing to adopt foreign knowledge and maintain regular contact with nearby human settlements. However, their scattered populations, limited resources, and ongoing struggle for survival against the Kingdom leave them with little capacity to develop such innovations on a large scale.
+
+Consequently, technological advances in Mousekin societies tend to occur slowly, and rarely spread far beyond the communities where they first appear.
