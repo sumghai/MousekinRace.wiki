@@ -716,3 +716,9 @@ The primary obstacle is not a lack of innovation, but the influence of the Mouse
 Independent Mousekin Towns are generally more willing to adopt foreign knowledge and maintain regular contact with nearby human settlements. However, their scattered populations, limited resources, and ongoing struggle for survival against the Kingdom leave them with little capacity to develop such innovations on a large scale.
 
 Consequently, technological advances in Mousekin societies tend to occur slowly, and rarely spread far beyond the communities where they first appear.
+****
+#### 6 Jun 2026 (Pride Month Edition)
+
+Poems, songs, and illustrations of flower arrangements dedicated to a “dearest friend” are common in Mousekin literature.
+
+These works often employ language of devotion, loyalty, and affection that modern readers may interpret as romantic. Chroniclers - the medieval Mousekin equivalent of historians - continue to debate how many describe close friendships and how many, in fact, reflect Achillean or Sapphic relationships, particularly where floral symbolism invokes fidelity, longing, or lifelong companionship. With the authors long deceased, their intent remains uncertain.
