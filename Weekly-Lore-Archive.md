@@ -718,7 +718,15 @@ Independent Mousekin Towns are generally more willing to adopt foreign knowledge
 Consequently, technological advances in Mousekin societies tend to occur slowly, and rarely spread far beyond the communities where they first appear.
 ****
 #### 6 Jun 2026 (Pride Month Edition)
-
 Poems, songs, and illustrations of flower arrangements dedicated to a “dearest friend” are common in Mousekin literature.
 
 These works often employ language of devotion, loyalty, and affection that modern readers may interpret as romantic. Chroniclers - the medieval Mousekin equivalent of historians - continue to debate how many describe close friendships and how many, in fact, reflect Achillean or Sapphic relationships, particularly where floral symbolism invokes fidelity, longing, or lifelong companionship. With the authors long deceased, their intent remains uncertain.
+****
+#### 13 Jun 2026
+When a reigning Mousekin King dies, his extended Royal Family, consisting of wives, concubines, and both legitimate and illegitimate descendants, typically undergoes a brief period of uncertainty before gradually fading from political prominence as the new King's household comes to dominate court life.
+
+Most princes and princesses establish branch noble houses or marry into existing ones, while a few ambitious princes may attempt to found rival Mousekin Kingdoms. Others devote themselves to the Mousekin Church, becoming clergymen or nuns.
+
+Those that continue to challenge the new King's authority after the succession rarely remain influential for long. Court physicians have long observed that such princes and princesses are unusually prone to hunting accidents, carriage mishaps, sudden illnesses, and other misfortunes that tend to shorten their life expectancy.
+
+While often unpleasant for those involved, this gradual dispersal of the previous King's household helps limit succession disputes and contributes to the remarkable political stability enjoyed by many Mousekin Kingdoms.
