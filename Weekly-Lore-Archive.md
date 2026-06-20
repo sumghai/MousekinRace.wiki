@@ -730,3 +730,10 @@ Most princes and princesses establish branch noble houses or marry into existing
 Those that continue to challenge the new King's authority after the succession rarely remain influential for long. Court physicians have long observed that such princes and princesses are unusually prone to hunting accidents, carriage mishaps, sudden illnesses, and other misfortunes that tend to shorten their life expectancy.
 
 While often unpleasant for those involved, this gradual dispersal of the previous King's household helps limit succession disputes and contributes to the remarkable political stability enjoyed by many Mousekin Kingdoms.
+****
+#### 20 Jun 2026
+Communal flower gardens are a prominent feature of many Mousekin villages, towns and cities, serving both as public gathering places and sources of local pride.
+
+It is not uncommon for Mousekins to travel considerable distances to visit renowned gardens. Some are known for their size or variety, while others attract visitors seeking particularly rare cultivars or seasonal displays that bloom for only a few weeks each year. Neighboring communities frequently compete to cultivate the most impressive gardens, although such rivalries are usually friendly in nature.
+
+Picnicking amongst the flowers is a popular pastime, particularly during the warmer months. Local inns, taverns and bakeries often prepare food baskets for visiting families and travelers, typically containing fresh bread, cheese, fruit preserves, pastries and flower-infused teas. Wealthier visitors may purchase more elaborate baskets featuring imported fruits, honey cakes and other luxury foods.
