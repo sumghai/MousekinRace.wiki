@@ -737,3 +737,10 @@ Communal flower gardens are a prominent feature of many Mousekin villages, towns
 It is not uncommon for Mousekins to travel considerable distances to visit renowned gardens. Some are known for their size or variety, while others attract visitors seeking particularly rare cultivars or seasonal displays that bloom for only a few weeks each year. Neighboring communities frequently compete to cultivate the most impressive gardens, although such rivalries are usually friendly in nature.
 
 Picnicking amongst the flowers is a popular pastime, particularly during the warmer months. Local inns, taverns and bakeries often prepare food baskets for visiting families and travelers, typically containing fresh bread, cheese, fruit preserves, pastries and flower-infused teas. Wealthier visitors may purchase more elaborate baskets featuring imported fruits, honey cakes and other luxury foods.
+****
+#### 27 Jun 2026
+While most Mousekin settlements are established in open meadows, some early proto-Mousekin communities living in hilly or mountainous regions excavated burrows directly into hillsides for shelter. Many such settlements were originally given names ending in the suffix "burrow" or "burrows".
+
+As Mousekin civilization developed, a number of these settlements gradually adopted the more dignified suffix "borough", reflecting their growth into fortified towns or regional centers, while others retained their older, more animal-like names as a reminder of their ancient origins.
+
+Today, settlements retaining the "burrow" suffix are often regarded as amongst the oldest continuously inhabited communities in their respective kingdoms, regardless of whether this is actually true.
