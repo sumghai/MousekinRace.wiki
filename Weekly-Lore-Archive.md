@@ -744,3 +744,12 @@ While most Mousekin settlements are established in open meadows, some early prot
 As Mousekin civilization developed, a number of these settlements gradually adopted the more dignified suffix "borough", reflecting their growth into fortified towns or regional centers, while others retained their older, more animal-like names as a reminder of their ancient origins.
 
 Today, settlements retaining the "burrow" suffix are often regarded as amongst the oldest continuously inhabited communities in their respective kingdoms, regardless of whether this is actually true.
+****
+#### 4 July 2026
+Mousekins living in medieval societies, both kingdom and independent town alike, have an instinctive dislike of empty walls and barren rooms. To them, a home should squeak of the family that dwells within it, and any undecorated room is often regarded as unfinished, or worse, unloved.
+
+Many Chroniclers believe this tendency is a holdover from proto-Mousekin ancestors, who carefully lined their burrows with leaves, moss, flowers, feathers and other natural materials to create warm, comfortable nests. Although modern Mousekins have long since abandoned such dwellings in favor of above-ground homes, the instinct to create a cosy and welcoming living space is thought to remain.
+
+Even the humblest households strive to adorn their homes with reminders of family, craftsmanship, and the beauty of flowers and trees. A poor peasant's cottage may display little more than pressed wildflowers, carved wooden ornaments or treasured family keepsakes, while wealthier homes often feature painted portraits of ancestors, embroidered cloths, fine furniture, and other heirlooms.
+
+Wealth changes only the quality and rarity of these adornments, not the Mousekin desire to surround themselves with visible reminders of home and family.
