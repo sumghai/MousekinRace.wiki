@@ -745,7 +745,7 @@ As Mousekin civilization developed, a number of these settlements gradually adop
 
 Today, settlements retaining the "burrow" suffix are often regarded as amongst the oldest continuously inhabited communities in their respective kingdoms, regardless of whether this is actually true.
 ****
-#### 4 July 2026
+#### 4 Jul 2026
 Mousekins living in medieval societies, both kingdom and independent town alike, have an instinctive dislike of empty walls and barren rooms. To them, a home should squeak of the family that dwells within it, and any undecorated room is often regarded as unfinished, or worse, unloved.
 
 Many Chroniclers believe this tendency is a holdover from proto-Mousekin ancestors, who carefully lined their burrows with leaves, moss, flowers, feathers and other natural materials to create warm, comfortable nests. Although modern Mousekins have long since abandoned such dwellings in favor of above-ground homes, the instinct to create a cosy and welcoming living space is thought to remain.
@@ -753,3 +753,8 @@ Many Chroniclers believe this tendency is a holdover from proto-Mousekin ancesto
 Even the humblest households strive to adorn their homes with reminders of family, craftsmanship, and the beauty of flowers and trees. A poor peasant's cottage may display little more than pressed wildflowers, carved wooden ornaments or treasured family keepsakes, while wealthier homes often feature painted portraits of ancestors, embroidered cloths, fine furniture, and other heirlooms.
 
 Wealth changes only the quality and rarity of these adornments, not the Mousekin desire to surround themselves with visible reminders of home and family.
+****
+#### 11 Jul 2026
+Mousekins have maintained cheesemaking traditions for centuries, producing a wide variety of hard and soft cheeses from cow, goat and giant cavy milk. Amongst the most famous is Cloverbury cheese, a cheddar-like variety originally produced from the milk of cows grazing clover-rich pastures.
+
+It is only within the last few centuries, following increased contact with humans on RimWorlds throughout the Pleiades Star Cluster, that consuming an entire block of cheese by itself acquired a mild social stigma. Repeated exposure to human stereotypes depicting mice as obsessive cheese-eaters has left many Mousekins reluctant to be seen doing so in public.
