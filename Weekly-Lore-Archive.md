@@ -758,3 +758,6 @@ Wealth changes only the quality and rarity of these adornments, not the Mousekin
 Mousekins have maintained cheesemaking traditions for centuries, producing a wide variety of hard and soft cheeses from cow, goat and giant cavy milk. Amongst the most famous is Cloverbury cheese, a cheddar-like variety originally produced from the milk of cows grazing clover-rich pastures.
 
 It is only within the last few centuries, following increased contact with humans on RimWorlds throughout the Pleiades Star Cluster, that consuming an entire block of cheese by itself acquired a mild social stigma. Repeated exposure to human stereotypes depicting mice as obsessive cheese-eaters has left many Mousekins reluctant to be seen doing so in public.
+****
+#### 18 Jul 2026
+Much like how human restaurants and food vendors may offer small, medium and large portion sizes, some Mousekin taverns and eateries provide both "regular" and "low cheese" variants of certain dishes. The distinction exists largely for social reasons, as patrons ordering the latter are less likely to be accused of conforming to human stereotypes regarding Mousekin dietary habits, regardless of whether the amount of cheese omitted is particularly substantial.
