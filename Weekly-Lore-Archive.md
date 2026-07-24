@@ -761,3 +761,8 @@ It is only within the last few centuries, following increased contact with human
 ****
 #### 18 Jul 2026
 Much like how human restaurants and food vendors may offer small, medium and large portion sizes, some Mousekin taverns and eateries provide both "regular" and "low cheese" variants of certain dishes. The distinction exists largely for social reasons, as patrons ordering the latter are less likely to be accused of conforming to human stereotypes regarding Mousekin dietary habits, regardless of whether the amount of cheese omitted is particularly substantial.
+****
+#### 25 Jul 2026
+Traditionally, the title of Crown Prince and Heir Apparent is held by the reigning Mousekin King's eldest legitimate son, or, in the absence of a suitable son, his closest male relative in the line of succession. However, the King's other children and grandchildren, regardless of legitimacy, may still become contenders for the throne if supported by powerful factions of nobles.
+
+Besides court intrigue, false accusations of crime or treason, and convenient "accidents", the King himself may simply decide to transfer the title to another descendant whom he considers more suitable. Some Kings have even changed their minds on their deathbeds, leaving their descendants and the nobility to determine which of the King's final wishes should be taken seriously.
