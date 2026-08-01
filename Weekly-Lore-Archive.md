@@ -766,3 +766,10 @@ Much like how human restaurants and food vendors may offer small, medium and lar
 Traditionally, the title of Crown Prince and Heir Apparent is held by the reigning Mousekin King's eldest legitimate son, or, in the absence of a suitable son, his closest male relative in the line of succession. However, the King's other children and grandchildren, regardless of legitimacy, may still become contenders for the throne if supported by powerful factions of nobles.
 
 Besides court intrigue, false accusations of crime or treason, and convenient "accidents", the King himself may simply decide to transfer the title to another descendant whom he considers more suitable. Some Kings have even changed their minds on their deathbeds, leaving their descendants and the nobility to determine which of the King's final wishes should be taken seriously.
+****
+#### 1 Aug 2026
+Market Day is a long-standing tradition observed throughout Mousekin settlements, serving as both a commercial gathering and a community festival held in the town square. Unlike the smaller daily or weekly farmers' markets found in many settlements, Market Day draws visitors from across the surrounding region.
+
+The schedule of Market Days varies between settlements, ranging from monthly occurrences in cities and large towns, to once every two months in villages, and once each season for outlying hamlets. Preparations often begin up to two weeks in advance, as local farmers and craftsmen prepare their finest wares and decorate their market stalls.
+
+On the day itself, local vendors are joined by travelling merchants offering exotic goods from distant lands, while Guardeners prepare marshmallow confections to raise funds for their local chapter. Entertainment is provided by travelling theatre troupes performing popular stage plays, alongside dancing, singing, and magic performances by Rodenami nomad caravans. Market Day is also when news, announcements, and rumours from neighbouring settlements spread most rapidly.
