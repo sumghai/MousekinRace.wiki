@@ -773,3 +773,8 @@ Market Day is a long-standing tradition observed throughout Mousekin settlements
 The schedule of Market Days varies between settlements, ranging from monthly occurrences in cities and large towns, to once every two months in villages, and once each season for outlying hamlets. Preparations often begin up to two weeks in advance, as local farmers and craftsmen prepare their finest wares and decorate their market stalls.
 
 On the day itself, local vendors are joined by travelling merchants offering exotic goods from distant lands, while Guardeners prepare marshmallow confections to raise funds for their local chapter. Entertainment is provided by travelling theatre troupes performing popular stage plays, alongside dancing, singing, and magic performances by Rodenami nomad caravans. Market Day is also when news, announcements, and rumours from neighbouring settlements spread most rapidly.
+****
+#### 8 Aug 2026
+Mousekin farmers swear by the old adage that when giant cavies lower themselves to the ground and tuck in their paws, rain is soon to follow.
+
+This saying has proven remarkably reliable over generations, though no one knows why the animals behave this way or how they seem to sense the coming weather.
