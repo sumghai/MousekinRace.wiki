@@ -778,3 +778,8 @@ On the day itself, local vendors are joined by travelling merchants offering exo
 Mousekin farmers swear by the old adage that when giant cavies lower themselves to the ground and tuck in their paws, rain is soon to follow.
 
 This saying has proven remarkably reliable over generations, though no one knows why the animals behave this way or how they seem to sense the coming weather.
+****
+#### 15 Aug 2026
+When a Mousekin departs on a distant journey, families and friends traditionally leave one place at the table empty - a vacant chair at home, or an unoccupied place on the tavern bench - which serves as a quiet expression of hope that the traveller will return safely. The chair is only filled again when the traveller returns, or when the family and friends finally accept that they will not. 
+
+Deliberately taking a place reserved for a traveller is usually considered a serious insult. More pointed still is to encourage and invite another Mousekin to sit there, which implies that the absent traveller is no longer considered a member of the household or community.
