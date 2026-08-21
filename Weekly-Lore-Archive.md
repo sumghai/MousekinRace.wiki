@@ -783,3 +783,10 @@ This saying has proven remarkably reliable over generations, though no one knows
 When a Mousekin departs on a distant journey, families and friends traditionally leave one place at the table empty - a vacant chair at home, or an unoccupied place on the tavern bench - which serves as a quiet expression of hope that the traveller will return safely. The chair is only filled again when the traveller returns, or when the family and friends finally accept that they will not. 
 
 Deliberately taking a place reserved for a traveller is usually considered a serious insult. More pointed still is to encourage and invite another Mousekin to sit there, which implies that the absent traveller is no longer considered a member of the household or community.
+****
+#### 22 Aug 2026
+Humans often have difficulty distinguishing individual Mousekins by their faces, a phenomenon comparable to the difficulty some humans experience when distinguishing individuals from unfamiliar ethnic groups. This is complicated by Mousekins' human-like head hair, which varies considerably in colour and style despite their predominantly white facial and body fur. 
+
+Two unrelated Mousekins with identical hairstyles may consequently appear nearly indistinguishable to humans, sometimes leading to mistaken assumptions that they are siblings or twins. Mousekins, meanwhile, insist they can easily distinguish individuals who appear nearly identical to "smoothskins", and are often genuinely baffled when humans confuse them.
+
+Despite extensive xenoanthropological study, it remains unclear exactly what facial or other visual cues Mousekins use to recognize one another so readily.
