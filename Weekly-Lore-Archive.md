@@ -790,3 +790,6 @@ Humans often have difficulty distinguishing individual Mousekins by their faces,
 Two unrelated Mousekins with identical hairstyles may consequently appear nearly indistinguishable to humans, sometimes leading to mistaken assumptions that they are siblings or twins. Mousekins, meanwhile, insist they can easily distinguish individuals who appear nearly identical to "smoothskins", and are often genuinely baffled when humans confuse them.
 
 Despite extensive xenoanthropological study, it remains unclear exactly what facial or other visual cues Mousekins use to recognize one another so readily.
+****
+#### 29 Aug 2026
+When sharing communal meals, Mousekins are traditionally expected to offer the last piece or serving to the other diners before taking it themselves, as taking it without asking is considered greedy and presumptuous. If everyone declines, however, the custom can lead to an awkward cycle of mutual and increasingly insistent offers, with each diner refusing to be the first to accept the final morsel.
