@@ -793,3 +793,8 @@ Despite extensive xenoanthropological study, it remains unclear exactly what fac
 ****
 #### 29 Aug 2026
 When sharing communal meals, Mousekins are traditionally expected to offer the last piece or serving to the other diners before taking it themselves, as taking it without asking is considered greedy and presumptuous. If everyone declines, however, the custom can lead to an awkward cycle of mutual and increasingly insistent offers, with each diner refusing to be the first to accept the final morsel.
+****
+#### 5 Sep 2026
+Giant Cavies and Pudgemice instinctively fall silent when they sense danger, an evolutionary holdover from when their ancestors were prey species.
+
+Mousekins travelling outside established territories have consequently learned to treat this sudden silence as an early warning of danger.
