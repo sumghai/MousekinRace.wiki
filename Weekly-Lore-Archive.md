@@ -798,3 +798,6 @@ When sharing communal meals, Mousekins are traditionally expected to offer the l
 Giant Cavies and Pudgemice instinctively fall silent when they sense danger, an evolutionary holdover from when their ancestors were prey species.
 
 Mousekins travelling outside established territories have consequently learned to treat this sudden silence as an early warning of danger.
+****
+#### 12 Sep 2026
+Mousekin teas are typically brewed from flower petals and buds, giving them a much more delicate flavor than the stronger aromatics of camellia sinensis leaves commonly used in human teas. As such, Mousekins generally do not take their tea with milk, as it would severely blunt the floral flavors.
