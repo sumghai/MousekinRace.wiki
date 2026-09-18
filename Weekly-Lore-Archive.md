@@ -801,3 +801,13 @@ Mousekins travelling outside established territories have consequently learned t
 ****
 #### 12 Sep 2026
 Mousekin teas are typically brewed from flower petals and buds, giving them a much more delicate flavor than the stronger aromatics of camellia sinensis leaves commonly used in human teas. As such, Mousekins generally do not take their tea with milk, as it would severely blunt the floral flavors.
+****
+#### 19 Sep 2026
+Mousekin names follow a recognizable structure:
+
+* Male first names are chosen from trees, shrubs, herbs, and masculine-sounding plant names (e.g. Aspen, Birch, Bramble, Flax, Moss, Oak, Rowan, Valerian).
+* Female first names are primarily chosen from feminine-sounding flowers (e.g. Azalea, Blossom, Dahlia, Holly, Jasmine, Lily, Primrose, Yarrow), and to a lesser extent herbs (e.g. Cinnamon).
+* Surnames are usually compound words describing a Mousekin's physical characteristics, actions, abilities, or associations with nature. Common forms include an adjective or verb combined with a Mousekin body part (e.g. Longtail, Patterpaw), a nature-themed word combined with an action (e.g. Nutcracker, Meadowdancer), or a description of a Mousekin's personality or abilities (e.g. Longstrider).
+* Members of the Mousekin Royal Family, including immediate extended branches, consistently use the surname Royaltail.
+
+There have been cases where Mouselings, typically orphaned by Grimalkin raids or accidentally abandoned by their families during brigand attacks on travelling caravans, have been adopted by human families and given human names. However, once such a Mouseling comes of age and learns more about their origins or reintegrates into Mousekin society, they almost always revert to using their birth Mousekin name, or adopt a new Mousekin-appropriate one.
