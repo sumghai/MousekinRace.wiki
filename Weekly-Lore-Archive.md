@@ -811,3 +811,8 @@ Mousekin names follow a recognizable structure:
 * Members of the Mousekin Royal Family, including immediate extended branches, consistently use the surname Royaltail.
 
 There have been cases where Mouselings, typically orphaned by Grimalkin raids or accidentally abandoned by their families during brigand attacks on travelling caravans, have been adopted by human families and given human names. However, once such a Mouseling comes of age and learns more about their origins or reintegrates into Mousekin society, they almost always revert to using their birth Mousekin name, or adopt a new Mousekin-appropriate one.
+****
+#### 26 Sep 2026
+Mousekin societies are primarily land-based and agricultural, with little tradition of boatbuilding beyond simple river craft. Most communities prefer to cross rivers using bridges, although towns and cities frequently make use of coracles for travel and commerce, ranging from small single-Mousekin vessels to larger variants used to transport goods between settlements.
+
+Because of their simple construction, coracles are generally used only in calm weather and favorable river conditions, while the bulk of Mousekin commerce and logistics continues to rely on giant-cavy-drawn wagons travelling overland.
