@@ -816,3 +816,13 @@ There have been cases where Mouselings, typically orphaned by Grimalkin raids or
 Mousekin societies are primarily land-based and agricultural, with little tradition of boatbuilding beyond simple river craft. Most communities prefer to cross rivers using bridges, although towns and cities frequently make use of coracles for travel and commerce, ranging from small single-Mousekin vessels to larger variants used to transport goods between settlements.
 
 Because of their simple construction, coracles are generally used only in calm weather and favorable river conditions, while the bulk of Mousekin commerce and logistics continues to rely on giant-cavy-drawn wagons travelling overland.
+****
+#### 3 Oct 2026
+**[Mousekin Lore of the Week]**
+
+A Mousekin Knight's plate armor design and coloration vary depending on their role and status:
+- Ordinary Mousekin Knights wear regular steel armor, with bespoke designs to suit particular fighting styles or personal tastes, though no gilding is permitted.
+- Knight Commanders in charge of groups of knights or entire armies have their armor fire-gilded with silver to reflect their veterancy and elevated status. Combined with a vivid blue plume and cape, this makes them readily identifiable in combat for organizational and morale purposes. Individual Knight Commanders may likewise customize their armor configuration to suit their preferences.
+- Elite Mousekin Knights who do not seek command may instead be selected to serve as members of the King's Guard, the Mousekin King's personal bodyguard of knights. Every member of the King's Guard wears identical armor fire-gilded in gold, marking their unique role within the Mousekin Kingdom while presenting a unified appearance.
+
+Because fire-treated plate armor is actively used in training, combat, and other duties rather than being reserved for purely ceremonial occasions, it must be regularly re-gilded and polished by specially trained craftsmice. Such artisans are generally found only in places such as the Royal Armory in Arcadia, Whitefur's Keep, or major cities with armor guilds holding Royal Warrants of Appointment.
