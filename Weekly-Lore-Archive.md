@@ -823,9 +823,14 @@ A Mousekin Knight's plate armor design and coloration vary depending on their ro
 - Knight Commanders in charge of groups of knights or entire armies have their armor fire-gilded with silver to reflect their veterancy and elevated status. Combined with a vivid blue plume and cape, this makes them readily identifiable in combat for organizational and morale purposes. Individual Knight Commanders may likewise customize their armor configuration to suit their preferences.
 - Elite Mousekin Knights who do not seek command may instead be selected to serve as members of the King's Guard, the Mousekin King's personal bodyguard of knights. Every member of the King's Guard wears identical armor fire-gilded in gold, marking their unique role within the Mousekin Kingdom while presenting a unified appearance.
 
-Because fire-treated plate armor is actively used in training, combat, and other duties rather than being reserved for purely ceremonial occasions, it must be regularly re-gilded and polished by specially trained craftsmice. Such artisans are generally found only in places such as the Royal Armory in Arcadia, Whitefur's Keep, or major cities with armor guilds holding Royal Warrants of Appointment.
+Because fire-gilded plate armor is actively used in training, combat, and other duties rather than being reserved for purely ceremonial occasions, it must be regularly re-gilded and polished by specially trained craftsmice. Such artisans are generally found only in places such as the Royal Armory in Arcadia, Whitefur's Keep, or major cities with armor guilds holding Royal Warrants of Appointment.
 ****
 #### 10 Oct 2026
 Herb sauce is a common condiment served alongside meat dishes in the cuisine of the medieval Mousekin middle and upper classes. While recipes vary between regions and even between entire Mousekin Kingdoms, the sauce is typically pale green in color and has a soft, fluffy texture, somewhat resembling wasabi from Old Earth Japan.
 
 Medieval Mousekins encountering Japanese cuisine for the first time in Urbworld human settlements have often mistaken wasabi for their familiar herb sauce, with predictably unpleasant results.
+****
+#### 17 Oct 2026
+Like their smaller guinea pig cousins, Giant Cavies sometimes make brief leaps, or "popcorn," when happy or excited. These bursts of joy may involve twisting their bodies, kicking their feet, or changing direction in mid-air.
+
+Although training can reduce the popcorning behaviour, there have been numerous recorded cases of Knights and Guardeners surviving a harrowing battle, duel, or other ordeal unscathed, only to suffer serious or even fatal injuries when their jubilant mounts suddenly erupt into a bout of jumping.
