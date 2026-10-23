@@ -834,3 +834,8 @@ Medieval Mousekins encountering Japanese cuisine for the first time in Urbworld 
 Like their smaller guinea pig cousins, Giant Cavies sometimes make brief leaps, or "popcorn," when happy or excited. These bursts of joy may involve twisting their bodies, kicking their feet, or changing direction in mid-air.
 
 Although training can reduce the popcorning behaviour, there have been numerous recorded cases of Knights and Guardeners surviving a harrowing battle, duel, or other ordeal unscathed, only to suffer serious or even fatal injuries when their jubilant mounts suddenly erupt into a bout of jumping.
+****
+#### 24 Oct 2026
+Sunday services at Mousekin churches typically commence with the Mouse-latin phrase "Dorime, Interimo Adapare", spoken by the presiding clergyperson, and prayers are concluded with "Ameno Ameno".
+
+Historians generally agree that the use of such phrases dates back to the time of Valerian the Wise and his thirteen disciples, when the Word of Valerian was regarded as a dangerous cult rather than the established religion of the present day. However, the meaning of these phrases, their original purpose, and even the necessity of a so-called Mouse-latin tongue remain subjects of particularly vigorous debate.
