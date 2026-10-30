@@ -839,3 +839,12 @@ Although training can reduce the popcorning behaviour, there have been numerous 
 Sunday services at Mousekin churches typically commence with the Mouse-latin phrase "Dorime, Interimo Adapare", spoken by the presiding clergyperson, and prayers are concluded with "Ameno Ameno".
 
 Historians generally agree that the use of such phrases dates back to the time of Valerian the Wise and his thirteen disciples, when the Word of Valerian was regarded as a dangerous cult rather than the established religion of the present day. However, the meaning of these phrases, their original purpose, and even the necessity of a so-called Mouse-latin tongue remain subjects of particularly vigorous debate.
+****
+#### 31 Oct 2026
+As an all-female paramilitary order, the Order of Floral Guardians has its own conventions of address. Guardeners generally refer to one another, or are addressed by others, as Sisters, regardless of rank or status. This includes apprentices, fully ordained Guardeners, and non-ordained administrative and support auxiliaries. In formal writing or address, a Guardener might be called Sister Hazel Patterpaw, while in casual conversation she would usually be called Sister Hazel.
+
+Lodge Mothers are generally addressed as Mother, followed by their name, such as Mother Lily Longtail or simply Mother Lily. However, when addressing one another as peers, Lodge Mothers use Sister instead, as in Sister Lily.
+
+The leader of the entire Order, the Mother Superior, is addressed by that title in writing and formal contexts. For example, one might write, "The Mother Superior has petitioned the King for additional funding to maintain the capital's communal flower gardens." In casual conversation, however, she may be addressed as Mother followed by her first name, as in "Good morrow, Mother Clementine."
+
+These conventions overlap with those of the Mousekin Church, where nuns are also addressed as Sisters. This occasionally causes confusion in everyday conversation, particularly when a Sister is expected to tend a flower garden but arrives carrying the Book of Valerian, or is asked to offer spiritual counsel and instead arrives with their shortsword and pruning shears.
