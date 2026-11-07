@@ -848,3 +848,10 @@ Lodge Mothers are generally addressed as Mother, followed by their name, such as
 The leader of the entire Order, the Mother Superior, is addressed by that title in writing and formal contexts. For example, one might write, "The Mother Superior has petitioned the King for additional funding to maintain the capital's communal flower gardens." In casual conversation, however, she may be addressed as Mother followed by her first name, as in "Good morrow, Mother Clementine."
 
 These conventions overlap with those of the Mousekin Church, where nuns are also addressed as Sisters. This occasionally causes confusion in everyday conversation, particularly when a Sister is expected to tend a flower garden but arrives carrying the Book of Valerian, or is asked to offer spiritual counsel and instead arrives with their shortsword and pruning shears.
+****
+#### 7 Nov 2026
+The traditional uniform of the Order of Floral Guardians (Guardeners) consists of a plain grey overdress, featuring a white embroidered line one Mousekin finger length above the hem and a square neckline trimmed with lace, worn over a plain white underdress. Its cut is intended to remain recognizably feminine while allowing sufficient freedom of movement for gardening and combat.
+
+The grey color reflects the Order's origins as servants tending the Royal Palace's flower gardens. Their original work gowns were made from coarse linen and dyed grey, deliberately distinguishing them from the brighter and richer colors worn by upper-class household servants, gentry, nobility and royalty.
+
+Following the sacrifice of countless servants who took up arms to defend the palace flower gardens against Grimalkin Stormtroopers many generations ago, the Mousekin King granted the surviving defenders the privilege of using finer cotton for the uniforms of their newly established martial Order. The Guardeners have retained the traditional grey color ever since, preserving a reminder of their humble origins and the sacrifices of their predecessors.
