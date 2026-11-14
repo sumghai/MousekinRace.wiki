@@ -855,3 +855,12 @@ The traditional uniform of the Order of Floral Guardians (Guardeners) consists o
 The grey color reflects the Order's origins as servants tending the Royal Palace's flower gardens. Their original work gowns were made from coarse linen and dyed grey, deliberately distinguishing them from the brighter and richer colors worn by upper-class household servants, gentry, nobility and royalty.
 
 Following the sacrifice of countless servants who took up arms to defend the palace flower gardens against Grimalkin Stormtroopers many generations ago, the Mousekin King granted the surviving defenders the privilege of using finer cotton for the uniforms of their newly established martial Order. The Guardeners have retained the traditional grey color ever since, preserving a reminder of their humble origins and the sacrifices of their predecessors.
+****
+#### 14 Nov 2026
+Toss-ball is a sport popular among commoners and the middle classes, with Mousekins of both sexes participating. As its name suggests, the game involves players tossing an inflated ball, typically made from stitched leather or a pig's bladder, between one another. However, the rules differ depending on the age of the players:
+
+- **Childhood version:** Commonly played by three to six Mouselings standing in a rough circle, with one player tossing the ball into the air for another player of their choosing to catch. Younger Mouselings typically play within a circle roughly one meter in diameter, while older children may extend their playing circle to two meter. A player who drops or fails to catch the ball three times over the course of the game is eliminated. The game continues until only one Mouseling remains, who is declared the winner.
+
+- **Adult version:** More closely resembles the human team sport of volleyball, with four Mousekin players on either side of a thin rope net dividing the playing area into two halves. Each team also has nine reserve players waiting on the sidelines, who replace teammates as they are eliminated. Any player who drops or fails to catch the ball even once is immediately eliminated from the game, with a replacement taking their place on the court. The game ends when every player on one team has been eliminated.
+
+Due to the physical limitations of Mousekins and rules such as those prohibiting jump serves, Toss-ball is often described as a rather sedate sport by human standards, although Mousekin players generally disagree.
