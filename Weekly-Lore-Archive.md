@@ -864,3 +864,14 @@ Toss-ball is a sport popular among commoners and the middle classes, with Mousek
 - **Adult version:** More closely resembles the human team sport of volleyball, with four Mousekin players on either side of a thin rope net dividing the playing area into two halves. Each team also has nine reserve players waiting on the sidelines, who replace teammates as they are eliminated. Any player who drops or fails to catch the ball even once is immediately eliminated from the game, with a replacement taking their place on the court. The game ends when every player on one team has been eliminated.
 
 Due to the physical limitations of Mousekins and rules such as those prohibiting jump serves, Toss-ball is often described as a rather sedate sport by human standards, although Mousekin players generally disagree.
+****
+#### 21 Nov 2026
+Various breeds of giant cavies have been domesticated by Mousekins, each selectively bred for particular purposes:
+* Arcadian Longstrider: The premier riding and endurance breed, favoured by knights, Guardeners, and messengers for its ability to cover great distances quickly and sustain prolonged travel
+* Meadowbrook Amblefoot: A surefooted and reliable riding breed, popular among ordinary travellers and those who regularly negotiate uneven terrain
+* Dillbury Broadback: A powerful, heavily built working breed, particularly well suited to hauling, ploughing, and other agricultural tasks
+* Violetham Velvetcoat: A breed selectively developed for its exceptionally dense and luxurious wool, which is regularly harvested for processing into warm, soft textiles
+* Sagebury Sweetheart: A particularly affectionate and sociable breed, known for forming deep attachments to its owners; it is especially popular among nobles seeking a devoted companion rather than a working animal
+* Roseville Prancer: An unusually inquisitive and playful breed, particularly responsive to training and enthusiastic about performing tricks for its noble masters
+
+Despite their different specialisations, all giant cavies appear to share the same golden coat, with white snouts and underbellies. To the human eye, the different breeds are practically indistinguishable. Naturally, many Mousekins, especially experienced cavy breeders, insist that they can easily tell them apart.
