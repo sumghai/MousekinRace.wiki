@@ -875,3 +875,10 @@ Various breeds of giant cavies have been domesticated by Mousekins, each selecti
 * Roseville Prancer: An unusually inquisitive and playful breed, particularly responsive to training and enthusiastic about performing tricks for its noble masters
 
 Despite their different specialisations, all giant cavies appear to share the same golden coat, with white snouts and underbellies. To the human eye, the different breeds are practically indistinguishable. Naturally, many Mousekins, especially experienced cavy breeders, insist that they can easily tell them apart.
+****
+#### 28 Nov 2026
+While Mouselings may play in shallow streams, and Mousekin peasants and commoners frequently bathe in them, Mousekins, particularly those from medieval societies, are exceptionally poor swimmers.
+
+Although the typical rotund Mousekin body contains a notable percentage of body fat, this aid to buoyancy is negated by the added weight and drag from waterlogged fur. Coupled with their relatively short limbs, which limit their ability to generate sufficient propulsion, most Mousekins would helplessly tread water for a limited time before eventually succumbing to exhaustion or hypothermia. There have also been countless anecdotal accounts of Mousekins being swept away in shallow floods or fast-flowing rivers that most adult humans would consider to be annoying inconveniences.
+
+Mousekins serving in the multi-species United Colonial Federation Marine Corps' 13th Marine Special Operations Regiment "Mousekin Rangers" undertake rigorous swimming training. This often comes as a nasty surprise for the Federation's adversaries, when Rangers in plate carriers and combat gear rapidly make their way across streams otherwise impassable to most mice.
